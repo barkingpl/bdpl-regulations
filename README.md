@@ -10,7 +10,8 @@ Official regulations and reference documents for the Barking and District Pool L
 | [Captain's Quick Start Guide](regulations-quickstart.md) | Essential information every captain needs to know |
 | [Fines & Disciplinary Guide](fines-guide.md) | Complete reference of all fines and penalties |
 | [Scorecard Quick Reference](scorecard-quick-reference.md) | Filling in the digital scorecard on RackEmApp |
-| [2026 Season Schedule](schedule-2026.md) | Last season's fixture list and key dates (2027 schedule to follow) |
+| [2027 Season Schedule](schedule-2027.md) | Draft calendar and key dates |
+| [2026 Season Schedule](schedule-2026.md) | Last season's calendar |
 
 ## Quick Links
 

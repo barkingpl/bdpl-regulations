@@ -1064,7 +1064,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 - All matches follow standard league format: 4 singles, 2 doubles, 4 singles (10 frames)
 - Line-up rules identical to league matches (see Sections 4.1 and 4.2)
 - Both line-ups are completed blind and in full before the match starts, as in league matches (see Section 4.2)
-- Teams beaten in the first round enter the Plate Competition (see Section 5.14)
+- Teams that lose their first match in this competition enter the Plate Competition (see Section 5.14)
 
 **Draw**
 - Conducted by a Committee member, witnessed by at least one other Committee or League member
@@ -1194,10 +1194,11 @@ The requirement to have played in a minimum number of league or cup matches (as 
 ## 5.7 Pat Little Delegates Cup
 
 **Eligibility**
-- One nominated player per team
-- Player must EITHER:
-  - Have acted as team representative in official League business at least FOUR times during the season, OR
-  - Be serving as a Committee member
+- The player must have **personally attended at least 2 of the season's 3 delegates meetings**
+- This applies to every player, including Committee members
+- Attendance is taken from the Committee's record of each meeting
+- **No substitutions:** attendance by a teammate does not count, and an entered player cannot be replaced by someone who does not qualify
+- **No exceptions:** the requirement is not reduced for any reason, including if a meeting is cancelled
 
 **Entry**
 - Each team may enter only ONE player
@@ -1318,7 +1319,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 - All matches follow the standard league format: 4 singles, 2 doubles, 4 singles (10 frames total)
 - Line-up rules are identical to league matches (see Sections 4.1 and 4.2)
 - Both line-ups are completed blind and in full before the match starts, as in league matches (see Section 4.2)
-- Teams beaten in the first round enter the Plate Competition (see Section 5.14)
+- Teams that lose their first match in this competition enter the Plate Competition (see Section 5.14)
 
 **Tie-Breaker**
 - If a match finishes 5–5, ONE additional sudden-death frame is played
@@ -1354,7 +1355,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 - All matches follow the standard league format: 4 singles, 2 doubles, 4 singles (10 frames total)
 - Line-up rules are identical to league matches (see Sections 4.1 and 4.2)
 - Both line-ups are completed blind and in full before the match starts, as in league matches (see Section 4.2)
-- Teams beaten in the first round enter the Plate Competition (see Section 5.14)
+- Teams that lose their first match in this competition enter the Plate Competition (see Section 5.14)
 
 **Tie-Breaker**
 - If a match finishes 5–5, ONE additional sudden-death frame is played
@@ -1381,10 +1382,11 @@ The requirement to have played in a minimum number of league or cup matches (as 
 ## 5.14 Plate Competition
 
 **Eligibility**
-- One combined plate for teams beaten in the first round of the Darren Henshaw KO Shield, the Premier Division Cup or the Division 1 Cup
-- The first round includes any preliminary round. The Committee will confirm which matches count as first-round matches when each draw is published
+- One combined plate for teams that lose their **first match** in the Darren Henshaw KO Shield, the Premier Division Cup or the Division 1 Cup
+- This means teams beaten in a preliminary round, and teams beaten in the first round without having played a preliminary
+- A team that wins a preliminary and then loses in the first round does **not** qualify through that competition
 - Qualifying teams are entered automatically
-- Each team is entered once only, even if beaten in the first round of more than one competition
+- Each team is entered once only, even if it qualifies through more than one competition
 - Player eligibility is the same as for the Premier Division Cup and Division 1 Cup
 
 **Format**
@@ -1400,8 +1402,14 @@ The requirement to have played in a minimum number of league or cup matches (as 
 - Published via official channels
 - First-drawn team plays at home wherever practical
 
-**Dates, Final & Trophies**
-- The Committee will publish the match dates, final venue and trophy arrangements before the start of the season
+**Dates**
+- Rounds are played on the team competition nights that follow the first rounds, as set out in the Season Schedule
+- If a team has a plate match and another team competition match on the same night, the other match takes priority. The plate match is played on the next Plate Catch-up Night or, if there isn't one, by agreement before the next plate round
+- Where the plate draw includes byes, they go first to teams that would otherwise have two matches on the same night
+
+**Final & Trophies**
+- The final is played on Finals & Presentation Night
+- The Committee will confirm trophy arrangements before the start of the season
 
 **Note:** Competition format subject to change at Committee discretion based on entries, venue availability, or time constraints.
 
@@ -1768,11 +1776,11 @@ Grievances may concern:
 | Darren Henshaw Shield | N/A (all teams) | Full match (10 frames) | Full team entries |
 | Premier Division Cup | N/A (Premier teams) | Full match (10 frames) | Premier Division teams only |
 | Division 1 Cup | N/A (Div 1 teams) | Full match (10 frames) | Division 1 teams only |
-| Plate Competition | N/A (first-round losers) | Full match (10 frames) | First-round losers of all team competitions |
+| Plate Competition | N/A (qualifying teams) | Full match (10 frames) | Teams that lose their first match in a team competition |
 | Alan Pointer Trophy | N/A (one per team) | Race to 4 (best of 7) | Top points scorer from each team |
 | Jeff Fuller Singles | 8 | Race to 4 (best of 7) | Open to all registered players |
 | Henry Thorpe Pairs | 8 | Race to 4 (best of 7) | Partners from same team |
-| Pat Little Delegates Cup | N/A | Race to 4 (best of 7) | Team rep or Committee member |
+| Pat Little Delegates Cup | N/A | Race to 4 (best of 7) | Must have attended 2 of 3 delegates meetings; one per team |
 | Tom McTaggert Trophy | N/A | Race to 4 (best of 7) | One per team; cannot also enter Pat Little |
 | Seniors Cup | 8 | Race to 4 (best of 7) | 50+ years old on competition date |
 | Ladies Cup | 8 | Race to 4 (best of 7) | Female players only |

@@ -144,11 +144,11 @@ See [Fines Guide](fines-guide.md) for complete list.
 | Darren Henshaw Shield | Teams | League match format |
 | Premier Division Cup | Premier Division teams | League match format |
 | Division 1 Cup | Division 1 teams | League match format |
-| Plate Competition | First-round losers of all team competitions | League match format |
+| Plate Competition | Teams that lose their first match in a team competition | League match format |
 | Alan Pointer Trophy | Top scorer per team | Race to 4 |
 | Jeff Fuller Singles | Any player (4+ matches) | Race to 4 |
 | Henry Thorpe Pairs | Pairs from same team | Race to 4 |
-| Pat Little Delegates Cup | Delegates or Committee | Race to 4 |
+| Pat Little Delegates Cup | One per team, must have attended 2 of 3 delegates meetings | Race to 4 |
 | Tom McTaggert Trophy | 1 nominee per team | Race to 4 |
 | Seniors/Ladies/Young Player | Eligible players | Race to 4 |
 
