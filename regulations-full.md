@@ -1004,7 +1004,7 @@ To enter any League competition, a player must:
 5. Not have unpaid fines exceeding £30
 
 **Minimum Match Attendance**
-- The Committee sets the minimum number of matches for each season and publishes it in the Season Schedule
+- The Committee sets the minimum number of matches for each season and publishes it in the Season Schedule. **For 2027 it is 8 matches**
 - League matches and team knockout matches (Darren Henshaw KO Shield, Premier Division Cup, Division 1 Cup and Plate Competition) all count
 - The appearance column on the Player of the Year statistics table, including cup competitions, is the **official record** of match attendance
 
@@ -1416,9 +1416,12 @@ The requirement to have played in a minimum number of league or cup matches (as 
 - If a team has a plate match and another team competition match on the same night, the other match takes priority. The plate match is played on the next Plate Catch-up Night or, if there isn't one, by agreement before the next plate round
 - Where the plate draw includes byes, they go first to teams that would otherwise have two matches on the same night
 
-**Final & Trophies**
+**Final**
 - The final is played on Finals & Presentation Night
-- The Committee will confirm trophy arrangements before the start of the season
+
+**Trophies**
+- Winners: one returnable perpetual trophy (retained for 1 year). There are no individual trophies
+- Returnable trophy conditions apply as per Section 5.15 (Returnable Trophies)
 
 **Note:** Competition format subject to change at Committee discretion based on entries, venue availability, or time constraints.
 

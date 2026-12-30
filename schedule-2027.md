@@ -1,6 +1,6 @@
 # BDPL 2027 Season Schedule
 
-**DRAFT: dates and venues to be confirmed by the Committee**
+**DRAFT: to be confirmed by the Committee**
 
 ---
 
@@ -23,7 +23,7 @@
 | 05/05/2027 | Darren Henshaw - Quarter Finals & Plate - Round 1 |  |
 | 12/05/2027 | Week 11 |  |
 | 19/05/2027 | Week 12 |  |
-| 26/05/2027 | Plate Catch-up Night | For teams double-booked on 05/05, or an extra round if more than 16 teams enter. Same night as the Europa League final: Committee to confirm |
+| 26/05/2027 | Plate Catch-up Night | For teams double-booked on 05/05, or an extra round if more than 16 teams enter |
 | 02/06/2027 | Week 13 |  |
 | 09/06/2027 | Week 14 |  |
 | 16/06/2027 | Week 15 |  |
@@ -45,15 +45,14 @@
 | 22/09/2027 | Week 23 |  |
 | 29/09/2027 | Henry Thorpe Pairs - Quarter and Semi Finals |  |
 | 06/10/2027 | Week 24 |  |
-| 13/10/2027 | Over 50's Cup - Round 1 | Minimum match attendance required (see below) |
+| 13/10/2027 | Over 50's Cup - All rounds up to the final | Minimum match attendance required (see below) |
 | 20/10/2027 | Week 25 |  |
 | 27/10/2027 | Week 26 |  |
 | 03/11/2027 | Week 27 |  |
+| 09/11/2027 | Delegates Meeting 3 & Pat Little Delegates Cup | Only players who have personally attended 2 of the 3 meetings |
 | 10/11/2027 | Alan Pointer Cup |  |
-| 16/11/2027 | Delegates Meeting 3 & Pat Little Delegates Cup | Only players who have personally attended 2 of the 3 meetings |
 | 17/11/2027 | Tom McTaggart Cup | Each team's POY runner up preferably |
-| 24/11/2027 | Over 50's Quarter and Semi Finals |  |
-| **27/11/2027** | **Finals and Presentation Night** | **Venue to be confirmed** |
+| **20/11/2027** | **Finals and Presentation Night** | **Mill House Social Club (to be booked)** |
 
 ---
 
@@ -74,11 +73,11 @@
 
 - **Player Transfer Requests:** 24th January 2027
 - **Pre-season Registration Closes:** 27th January 2027
-- **Delegates Meetings:** 26th January, 10th August and 16th November 2027
+- **Delegates Meetings:** 26th January, 10th August and 9th November 2027
 - **Player Registration Cutoff:** 1st September 2027 (midnight)
 - **Rescheduled Fixtures Deadline:** 1st September 2027
-- **Returnable Trophies Due Back:** 30th October 2027
-- **Finals Night:** 27th November 2027
+- **Returnable Trophies Due Back:** 23rd October 2027
+- **Finals Night:** 20th November 2027 at Mill House Social Club
 - **AGM:** 14th December 2027
 
 ### Plate Competition
@@ -92,7 +91,7 @@
 ### Competition Eligibility Reminder
 
 - The Jeff Fuller Singles and Henry Thorpe Pairs are later in the season than in 2026, so that everyone has had time to reach the minimum match attendance
-- **Minimum match attendance for 2027: to be confirmed by the Committee**
+- **Minimum match attendance for 2027: 8 matches**
 - League and team knockout matches both count. The Player of the Year table, including cup competitions, is the official record
 - Registered captains are exempt from the minimum
 - There is no Ladies Cup or Young Player Cup in 2027

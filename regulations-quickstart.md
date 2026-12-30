@@ -76,7 +76,7 @@ Paper scorecards are no longer accepted.
 - Players can only be registered with ONE team
 
 ### Competition Eligibility
-Most competitions have a **minimum match attendance**, published in the [Season Schedule](schedule-2027.md). League and team cup matches both count, and the Player of the Year table is the official record. Registered captains are exempt.
+Most competitions have a **minimum match attendance of 8 matches**. See the [Season Schedule](schedule-2027.md) for dates. League and team cup matches both count, and the Player of the Year table is the official record. Registered captains are exempt.
 
 ---
 
