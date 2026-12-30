@@ -27,28 +27,28 @@
 | 02/06/2027 | Week 13 |  |
 | 09/06/2027 | Week 14 |  |
 | 16/06/2027 | Week 15 |  |
-| 23/06/2027 | Divisional Cups - Semi Finals & Plate - Quarter Finals |  |
+| 23/06/2027 | Divisional Cups - Semi Finals & Plate - Quarter Finals | Double-booked Plate matches to be played by agreement before 01/09 |
 | 30/06/2027 | Week 16 |  |
 | 07/07/2027 | Week 17 |  |
-| 14/07/2027 | Plate Catch-up Night | For teams double-booked on 23/06. Free week for everyone else |
-| 21/07/2027 | Week 18 |  |
+| 14/07/2027 | Week 18 |  |
+| 21/07/2027 | Week 19 | Third fixtures begin |
 | 28/07/2027 | Jeff Fuller Singles - Round 1 | Minimum match attendance required (see below) |
-| 04/08/2027 | Week 19 | Third fixtures begin |
+| 04/08/2027 | Week 20 |  |
 | 10/08/2027 | Delegates Meeting 2 |  |
 | 11/08/2027 | Henry Thorpe Pairs - Round 1 | Minimum match attendance required (see below) |
-| 18/08/2027 | Week 20 |  |
-| 25/08/2027 | Week 21 |  |
+| 18/08/2027 | Week 21 |  |
+| 25/08/2027 | Week 22 |  |
 | 01/09/2027 | Cut Off for new player registrations | Midnight deadline. Rescheduled fixtures must be played by this date. No further matches to be rescheduled after this date. |
 | 01/09/2027 | Darren Henshaw - Semi Finals & Plate - Semi Finals |  |
-| 08/09/2027 | Week 22 |  |
+| 08/09/2027 | Week 23 |  |
 | 15/09/2027 | Jeff Fuller Singles - Quarter and Semi Finals |  |
-| 22/09/2027 | Week 23 |  |
+| 22/09/2027 | Week 24 |  |
 | 29/09/2027 | Henry Thorpe Pairs - Quarter and Semi Finals |  |
-| 06/10/2027 | Week 24 |  |
-| 13/10/2027 | Over 50's Cup - All rounds up to the final | Minimum match attendance required (see below) |
-| 20/10/2027 | Week 25 |  |
-| 27/10/2027 | Week 26 |  |
-| 03/11/2027 | Week 27 |  |
+| 06/10/2027 | Week 25 |  |
+| 13/10/2027 | Over 50's Cup - Night 1 | Down to the last 16. Minimum match attendance required (see below) |
+| 20/10/2027 | Week 26 |  |
+| 27/10/2027 | Week 27 |  |
+| 03/11/2027 | Over 50's Cup - Night 2 | Last 16 down to the two finalists |
 | 09/11/2027 | Delegates Meeting 3 & Pat Little Delegates Cup | Only players who have personally attended 2 of the 3 meetings |
 | 10/11/2027 | Alan Pointer Cup |  |
 | 17/11/2027 | Tom McTaggart Cup | Each team's POY runner up preferably |
@@ -85,7 +85,7 @@
 - A team enters the Plate if it loses its **first match** in the Darren Henshaw Shield or its Divisional Cup, whether that is a prelim or a first-round match
 - A team that wins a prelim and then loses in the first round does **not** enter through that competition
 - Each team is entered once only
-- If a team has a Plate match and another team competition match on the same night, the other match is played first and the Plate match moves to the next Plate Catch-up Night. If there isn't one, it is played by agreement before the next round
+- If a team has a Plate match and another team competition match on the same night, the other match is played first and the Plate match moves to the Plate Catch-up Night on 26th May, or later in the season is played by agreement before the next Plate round
 - The Plate final is played on Finals and Presentation Night
 
 ### Competition Eligibility Reminder
