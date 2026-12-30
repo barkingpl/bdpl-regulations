@@ -7,6 +7,7 @@ Official regulations and reference documents for the Barking and District Pool L
 | Document | Description |
 |----------|-------------|
 | [Full Regulations](regulations-full.md) | Complete official regulations for the 2027 season |
+| [What's New for 2027](whats-new-2027.md) | Short summary of the rule changes for 2027 |
 | [Captain's Quick Start Guide](regulations-quickstart.md) | Essential information every captain needs to know |
 | [Fines & Disciplinary Guide](fines-guide.md) | Complete reference of all fines and penalties |
 | [Scorecard Quick Reference](scorecard-quick-reference.md) | Filling in the digital scorecard on RackEmApp |
