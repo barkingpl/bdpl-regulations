@@ -8,7 +8,7 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 
 ## Match Night
 
-- **Scorecards are now digital.** Every match is recorded in RackEmApp. Paper scorecards and WhatsApp photos are no longer accepted.
+- **Scorecards are now digital.** Every match is recorded in RackEmApp. Paper scorecards and WhatsApp photos are no longer accepted. **More details on how this will work will follow shortly.**
 - **There is no signing in.** Captains name their players in the app, and that is the line-up.
 - **Line-ups are blind.** Fill in the whole card (S1-S8, P1 and P2) and lock it in by **20:25**. You can't see the other team's line-up until both are locked in, and you can't change yours afterwards, except for an agreed doubles substitution for injury or illness.
 - **5 players must be present to start.** You can also name players who are still on their way.
@@ -29,10 +29,6 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 - **Minimum attendance is now 8 matches** (was 4). League and team cup matches both count, using the Player of the Year table. Registered captains are still exempt.
 - **Pat Little Delegates Cup:** you must personally attend 2 of the 3 delegates meetings. No substitutions or exceptions.
 - **Not running in 2027:** the Ladies Cup and the Young Player Cup.
-
-## Player of the Year
-
-- If your opponent forfeits, you still get your points, as long as you are present and named in that frame.
 
 ## Dates to Remember
 
