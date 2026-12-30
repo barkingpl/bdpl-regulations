@@ -1,4 +1,4 @@
-# BDPL 2026 — Captain's Quick Start Guide
+# BDPL 2027 — Captain's Quick Start Guide
 
 Everything you need to know to run your team. For full details, see the [Complete Regulations](regulations-full.md).
 
@@ -8,18 +8,27 @@ Everything you need to know to run your team. For full details, see the [Complet
 
 ### Before You Arrive
 - [ ] Confirm 5+ players available
-- [ ] Know your line-up (S1-S8 and doubles pairings)
+- [ ] Know your full line-up (S1-S8, P1 and P2)
+- [ ] Check you can log in to RackEmApp, or appoint a digital delegate who can
 - [ ] Check you have transport to venue
 
 ### Key Deadlines
 
 | Time | What Happens |
 |------|--------------|
-| **20:30** | All players must be signed in (minimum 5) |
+| **20:15** | At least 5 players from each team at the venue |
+| **20:25** | Both captains' full line-ups locked in on RackEmApp |
+| **20:30** | Match starts (minimum 5 players present) |
 | **20:45** | Not ready? Forfeit S1 & S2 + £10 fine |
 | **21:00** | Not ready? Forfeit entire match 10-0 + £10 fine |
 
-> **WARNING:** It is the HOME team's responsibility to provide the official BDPL scorecard. No scorecard = 1 league point deducted regardless of result!
+### Your Line-up
+
+- There is no signing in. Name your players in RackEmApp and that's your line-up
+- Fill in the **whole card** before the match starts
+- Both line-ups are **blind**: you can't see the other team's until both are locked in
+- You can name players who are still on their way, but **if they aren't there when their frame is called, it's forfeited**
+- Captains can agree to play another frame first if someone is running late. That's between the two of you: **the Committee won't hear any grievance or dispute about it**, and its position will be that the frame should have been forfeited
 
 ---
 
@@ -27,7 +36,7 @@ Everything you need to know to run your team. For full details, see the [Complet
 
 **10 frames total:**
 - S1, S2, S3, S4 (singles)
-- D1, D2 (doubles)
+- P1, P2 (doubles)
 - S5, S6, S7, S8 (singles)
 
 ### Player Rules
@@ -41,15 +50,22 @@ Everything you need to know to run your team. For full details, see the [Complet
 - Draw = 1 point
 - Loss = 0 points
 
+### On the Night
+- Every frame starts with a lag for the break
+- The home team provides some form of food for both teams at league matches (£10 fine if not)
+
 ---
 
 ## AFTER THE MATCH
 
-### Result Submission
-1. Take a clear photo of the completed scorecard
-2. Post to your Divisional WhatsApp group
-3. **Deadline: Tuesday 23:59**
-4. Late submission = £10 fine
+### Confirming the Result
+
+1. The home team enters each frame in RackEmApp and the away team approves it
+2. At the end, the home team submits the result and the away team approves it. The captain or digital delegate can do this
+3. Do it on the night if you can. **Final deadline: 15:00 the next day**
+4. Not happy with the result? Register a dispute in RackEmApp instead of confirming, **and** raise a grievance by midnight the next day
+
+Paper scorecards are no longer accepted.
 
 ---
 
@@ -87,12 +103,15 @@ Penalties are **cumulative** — miss both = £50 + 1 point.
 | Offence | Fine |
 |---------|------|
 | Playing unregistered player | £10 per player |
-| Late result submission | £10 |
+| Result not in RackEmApp by 15:00 next day | £5 |
+| Result not in RackEmApp by 20:00 Friday | £10 |
 | Not ready by 20:45 | £10 |
 | Not ready by 21:00 | £10 |
+| No food provided (home team, league match) | £10 |
 | Missing delegates meeting | £25 |
 | Missing AGM | £10 |
 | Line-up breach | £10 |
+| Named player not there when frame is called | No fine, frame forfeited |
 
 See [Fines Guide](fines-guide.md) for complete list.
 
@@ -100,16 +119,18 @@ See [Fines Guide](fines-guide.md) for complete list.
 
 ## POSTPONEMENTS
 
-- Request via Committee **as early as possible**
-- Granted at **Committee discretion only**
-- Rearranged matches must be played within set timeframe
-- Failure to rearrange = match may be awarded to other team
+- Each team gets **ONE** rescheduled fixture per season
+- Tell the Committee **and** the other team at least **24 hours before** the match, via the Divisional WhatsApp group
+- Less than 24 hours' notice, or a second request = play as scheduled or forfeit 10-0
+- Agree a new date before the deadline in the Season Schedule. If you can't agree, the Committee sets it
+- Once a fixture between two teams is rescheduled, it must be played before another between them can be moved
+- Not played by the deadline = match voided or awarded at Committee discretion
 
 ---
 
 ## GRIEVANCES
 
-1. Raise in Divisional WhatsApp first
+1. Captain posts in the Divisional WhatsApp by **midnight the day after the match**, saying only that you wish to start the grievance process. **No details in the group**
 2. If unresolved → Division Support person reviews
 3. If still unresolved → Full Committee decides
 4. **Committee decision is final** — no appeals
@@ -121,6 +142,9 @@ See [Fines Guide](fines-guide.md) for complete list.
 | Competition | Who Can Enter | Final Format |
 |-------------|---------------|--------------|
 | Darren Henshaw Shield | Teams | League match format |
+| Premier Division Cup | Premier Division teams | League match format |
+| Division 1 Cup | Division 1 teams | League match format |
+| Plate Competition | First-round losers of all team competitions | League match format |
 | Alan Pointer Trophy | Top scorer per team | Race to 4 |
 | Jeff Fuller Singles | Any player (4+ matches) | Race to 4 |
 | Henry Thorpe Pairs | Pairs from same team | Race to 4 |
@@ -138,4 +162,4 @@ See [Fines Guide](fines-guide.md) for complete list.
 
 ---
 
-*BDPL 2026 — Quick Start Guide v1.0*
+*BDPL 2027 — Quick Start Guide v2.0*

@@ -1,10 +1,10 @@
 # BARKING AND DISTRICT POOL LEAGUE
-## Official Regulations 2026
+## Official Regulations 2027
 
 ---
 
-**Document Version:** 1.0  
-**Effective Date:** February 2026  
+**Document Version:** 2.0  
+**Effective Date:** February 2027  
 **Issued By:** BDPL Committee
 
 ---
@@ -17,7 +17,15 @@
 
 **Match Night:** The scheduled evening on which a league fixture or competition match takes place.
 
-**Official Channels:** Divisional WhatsApp groups, League website, and any other communication platforms designated by the Committee.
+**Official Channels:** Divisional WhatsApp groups, League website, RackEmApp, and any other communication platforms designated by the Committee.
+
+**RackEmApp:** The app the League uses for line-ups, scorecards and match results.
+
+**Digital Scorecard:** The scorecard for a match in RackEmApp. It is the only official record of a match.
+
+**Digital Delegate:** A registered player chosen by their captain to run the digital scorecard on the captain's behalf, including entering the line-up and confirming the result.
+
+**Line-up:** The players a captain has named for every frame of a match (S1-S8, P1 and P2).
 
 **Spirit of the Game:** The principle that all participants will act honestly, fairly, and in accordance with both the letter and intent of these regulations.
 
@@ -148,24 +156,25 @@ The League season runs from **February to November** each year.
 - Result recorded as **10-0 win**
 - **2 points** awarded
 - **Frame difference adjustment:** Only **+6** added to frame difference (not +10)
-- Must submit completed match card as per normal procedures
+- Must submit a completed digital scorecard as set out below
 
-**Match Card Submission (Walkovers/Cancellations):**
-- The **attending team's captain** must complete and submit a match card
-- Card must list all players who were present and ready to play (or would have been available if notified of cancellation in advance)
+**Scorecard Submission (Walkovers/Cancellations):**
+- The **attending team's captain** (or digital delegate) must complete and submit the digital scorecard in RackEmApp
+- The scorecard must list all players who were present and ready to play (or would have been available if notified of cancellation in advance)
 - Players should be allocated to frame positions (S1-S8, P1-P2) as if match had been played
+- The non-attending team does not need to confirm the result for it to stand
 - **Deadline:** 15:00 next day (same as regular matches)
 - **Standard fines apply** for late submission (£5 after 15:00, £10 after 20:00 Friday)
 
 **Player of the Year Points (Walkovers/Cancellations):**
-- Players from the attending team listed on the submitted card will receive:
+- Players from the attending team listed on the submitted scorecard will receive:
   - **1 attendance point** (for being present and ready, or available)
   - **2 win points** (standard win points for first frame listed)
-  - Total: **3 points** per player listed on card
+  - Total: **3 points** per player listed on the scorecard
 - Players should be listed in first frame position (S1-S4) to receive win points
-- **If no card is submitted:** No players receive any Player of the Year points
-- **Committee will NOT remind captains** to submit walkover cards
-- It is the **captain's sole responsibility** to ensure card submission
+- **If no scorecard is submitted:** No players receive any Player of the Year points
+- **Committee will NOT remind captains** to submit walkover scorecards
+- It is the **captain's sole responsibility** to ensure the scorecard is submitted
 
 **Rationale for Frame Difference Adjustment:**
 - Prevents excessive frame difference advantage from opponent no-shows/cancellations
@@ -177,9 +186,9 @@ The League season runs from **February to November** each year.
 
 Where a match is cancelled by the opposing team before the attending team has travelled to the venue (including cancellations with less than 24 hours notice, which do not qualify for rescheduling under Section 4.6):
 
-- The attending team's captain must still complete and submit a match card as set out above
-- The card must list all players who would have been available to play that evening, allocated to frame positions (S1–S8, P1–P2) as if the match had been played
-- As no official BDPL scorecard may be accessible, the card may be submitted on paper or in any equivalent clear, legible written format without penalty — the £10 fine for failure to provide an official scorecard does not apply to either team's captain in this circumstance, though the cancelling team remains liable for the standard cancellation penalties
+- The attending team's captain must still complete and submit the digital scorecard as set out above
+- The scorecard must list all players who would have been available to play that evening, allocated to frame positions (S1–S8, P1–P2) as if the match had been played
+- The cancelling team remains liable for the standard cancellation penalties
 - The standard submission deadline (15:00 the day following the scheduled match) and late-submission fines apply
 - Player of the Year points are awarded per the standard walkover rules
 - The Committee reserves the right to query the availability of listed players where the number listed appears inconsistent with the team's normal match-night attendance (see Section 4.10, Spirit of the Game)
@@ -188,7 +197,7 @@ Where a match is cancelled by the opposing team before the attending team has tr
 1. **Frame Difference** (frames won minus frames lost)
 2. **Playoff Match** if still level after frame difference
    - Format: Standard league format (4 singles, 2 doubles, 4 singles)
-   - If playoff also drawn: single sudden-death frame between any two signed-in players
+   - If playoff also drawn: single sudden-death frame between any one player from each team who is named in the line-up and present
 3. Playoffs must be completed before Finals & Presentation Night
 4. Committee arranges playoff logistics; its decisions on venue and timing are final
 
@@ -393,8 +402,8 @@ Players must meet ALL of these criteria:
 ## 4.1 Team Composition & Line-ups
 
 ### Minimum Players
-- **Minimum:** 5 registered players present and signed in to fulfill fixture
-- **Maximum:** 12 players may be named on match sheet
+- **Minimum:** 5 registered players present to start the match
+- **Maximum:** 12 players may be named in the line-up
 
 ### Captain's Team Selection
 
@@ -402,9 +411,9 @@ Players must meet ALL of these criteria:
 
 - Captains may select any combination of registered players who are present and eligible
 - There is **no requirement** to play all players who are in attendance
-- Players who attend but are not selected do not need to be named on the match sheet
+- Players who attend but are not selected do not need to be named in the line-up
 - Players who attend but do not play a frame do **not** receive Player of the Year points
-- Only players who play at least one frame receive POY attendance points
+- Only players who play at least one frame receive POY attendance points, except where their opponent forfeits the frame (see Section 5.4)
 - Captains' selection decisions are final and not subject to challenge or grievance providing they are within the regulations
 - Players must respect the captain's selection decisions
 
@@ -466,123 +475,111 @@ The following are NOT permitted for players playing two singles:
 - Result recorded as **10-0** to attending team
 - Non-attending team: **0 points, -10 frame difference, £10 fine**
 - Attending team: **2 points, +6 frame difference** (see Section 2.3 for walkover rules)
-- Attending team captain must submit match card for Player of the Year points
+- Attending team captain must submit the digital scorecard for Player of the Year points
 
-## 4.2 Signing In & Team Sheet Deadlines
+## 4.2 Line-ups & Match Night Deadlines
+
+There is no signing in. Each captain names their players in RackEmApp, and that is their line-up for the match.
 
 ### Critical Timings ⏰
 
 | Time | Requirement | Penalty if Missed |
 |------|-------------|-------------------|
 | **20:15** | Both teams: minimum 5 players physically present at venue | £10 + frame forfeit |
-| **20:20** | **HOME** captain: minimum 5 signed in; S1-S4 and P1 populated | £10 + frame forfeit |
-| **20:25** | **AWAY** captain: same requirements as home team | £10 + frame forfeit |
-| **20:30** | Match must start | - |
+| **20:25** | Both captains: full line-up locked in on RackEmApp | £10 + frame forfeit |
+| **20:30** | Match must start, with minimum 5 players from each team present | - |
 | **20:45** | Last chance or forfeit 2 frames | £10 + S1 & S2 forfeited |
 | **21:00** | Last chance or forfeit match | £10 + match awarded 10-0 |
 
-### Pre-Match Requirements (Strict Enforcement)
+### Blind Line-ups
 
-**By 20:20 (Home) / 20:25 (Away):**
-✓ Minimum 5 players signed in on match sheet  
-✓ All signed players physically present  
-✓ S1-S4 fully populated with player names  
-✓ P1 (first doubles) fully populated (both players in your pair named)  
-✓ **Pre-signing absent players strictly prohibited**
+**This applies to every league match and every team competition match.**
 
-**Remaining Frames (P2, S5, S6, S7, S8):**
-- May be populated frame by frame as the match progresses
-- Players must sign the card before starting their frame
-- Additional players (6-12) may arrive during the match and play, provided they sign the card before starting their frame
+- Both captains complete their line-ups blind, without seeing the other team's
+- The **whole line-up** must be filled in before the match starts: S1-S8, P1 and P2
+- Line-ups are revealed only once both captains have locked theirs in
+- Once locked in, a line-up **cannot be changed**, except for an injury or illness substitution (see below)
+- A team with only 5 players marks P2 and S6 as forfeited (see Section 4.1)
 
-### Doubles Declaration
+**Neither captain may look at, or try to find out, the other team's line-up before locking in their own.** This is a breach of this rule and of the spirit of the game (Section 4.10). The Committee may at its discretion:
+- Award any or all of the affected frames to the opposing team
+- Issue a £10 fine to the offending team
+- Take further action under Section 4.9 (Conduct) if the breach is considered deliberate
 
-**Before First Doubles Frame:**
-- Both doubles pairs (P1 and P2, if applicable) must be **declared in full**
-- Once declared, pairings **cannot be changed**
+### Players Not Present When Their Frame Is Called
 
-**Exception:** If player suffers injury or illness immediately before their doubles frame:
-- If captains agree the injured or ill player can be substituted, but will not be eligible for any other frames that evening
+- At least 5 players must be present for the match to start. A captain may also name players who have not yet arrived
+- **If a named player is not there when their frame is called, that frame is forfeited.** This includes a doubles frame where either partner is missing
+- There is no additional fine for a frame forfeited in this way
+
+**Playing Another Frame First**
+
+Captains are encouraged to act in a positive and fair spirit. If a player is struggling to get to the venue, the two captains may agree to play another frame first.
+
+- This is entirely a matter for the two captains, and both must agree
+- **The Committee will not consider any grievance or dispute arising from such an agreement**
+- The Committee's position will be that the frame should have been forfeited when it was called
+
+### Injury or Illness Before a Doubles Frame
+
+If a player suffers injury or illness immediately before their doubles frame:
+- If captains agree, the injured or ill player can be substituted, but will not be eligible for any other frames that evening
 - If an agreement can't be reached, the frame will be forfeited
 - Counts as a played frame for all involved
 
 ### Penalties for Breaches
 
-**All timing or signing-in rule breaches result in:**
+**Missing a deadline or breaching the line-up rules results in:**
 - Affected frame(s) awarded to opponents
 - **£10 fine** to offending team
-- Forfeited frames count as played frames for player eligibility purposes
+
+Forfeited frames count as played frames for player eligibility purposes.
 
 ## 4.3 Match Start
 
 ### Lag
 - **All frames:** Begin with lag to determine break
+- This applies regardless of any break order shown in RackEmApp
 
 ### Ready to Play
 - Both players must be present and ready when their frame is called
-- Delays caused by player absence may result in frame forfeiture at referee's discretion
-- **Maximum grace period:** 5 minutes
+- If a player is not at the venue when their frame is called, the frame is forfeited (see Section 4.2)
+- If a player is at the venue but not ready, the frame may be forfeited at the referee's discretion after a **maximum grace period of 5 minutes**
 
-## 4.4 Result Sheets & Match Recording
+## 4.4 Digital Scorecards & Match Recording
 
-### Official BDPL Scorecards
+### Digital Scorecards
 
-**All teams must use official BDPL scorecards** for recording match results.
+**All matches must be recorded on the digital scorecard in RackEmApp.** Paper scorecards, and photos of them, are not accepted.
 
-**Home Team Responsibility:**
-- It is the **home team's responsibility** to provide an official BDPL scorecard for every match
-- Home teams should maintain an adequate supply of official scorecards
-- Teams will be issued with official scorecards at the start of each season
-- If running low on scorecards, teams must request more from the Committee before their next home match
+- Each captain must have access to RackEmApp on match night, or appoint a digital delegate who does
+- The digital delegate can do anything on the scorecard that these regulations require of the captain
+- The captain remains responsible for everything their digital delegate enters or confirms
+- Player registration deadlines (Section 3.2) apply regardless of what RackEmApp allows on the night
 
-**If Home Team Cannot Provide Official Scorecard:**
-- The result may be submitted on paper as a temporary measure
-- The home team will receive a **£10 fine** for each occurrence
-- This penalty applies regardless of match result (win, draw, or loss)
-- The fine is applied immediately upon confirmation of the violation
+### Recording Frames
 
-**Away Team Using Unofficial Scorecards:**
-- Away teams are not expected to bring scorecards
-- However, if an away team voluntarily uses unofficial scorecards or paper when an official scorecard was available, the standard penalties apply:
-  - First offence: **Warning** and requirement to resubmit on official scorecard within 24 hours
-  - Repeat offence: **£10 fine** and requirement to resubmit on official scorecard
-  - Persistent offence: Result may be voided at Committee discretion, plus escalating fines
+- The **home** captain or digital delegate enters the result of each frame as it finishes
+- The **away** captain or digital delegate approves it
+- If the away team disagrees with an entry, they should not approve it until the two captains have resolved it
+- A forfeited frame must be marked as a forfeit for both teams and awarded to the team that did not forfeit
 
-**Emergency Situations:**
-- In genuine emergency situations where no official scorecard is available and the issue could not have been foreseen (e.g., scorecards lost or damaged immediately before match), teams must contact the Committee immediately
-- Committee may waive the £10 fine at its discretion if satisfied the situation was unavoidable
+### Confirming the Result
 
-### Completion Requirements
+**Both teams must confirm the final result in RackEmApp** at the end of the match. Either the captain or the digital delegate may do this for their team.
 
-**Official result sheets must include:**
+- The home team submits the result, then the away team approves it
+- Confirming means the team accepts the result as accurate, and waives the right to dispute it later (except for conduct issues)
+- The match is not complete until both teams have confirmed
 
-✓ All player names  
-✓ Frame results  
-✓ Final score  
-✓ Both captain signatures  
-✓ Date
+**Disputing the Result:**
+- A captain who does not accept the result, and cannot resolve it with the other captain on the night, should register a dispute in RackEmApp instead of confirming
+- Registering a dispute in RackEmApp **does not start a grievance**. The captain must also raise one by midnight the following day (see Part 6)
+- The other team should still confirm the result as normal
 
-**Player Name Format:**
-- Player names must be written as "Initial. Surname" (e.g., D. Potalot for Dave Potalot)
-- If two players with the same surname are on the same team, the first name must be fully provided for both (e.g., Dave Potalot and Steve Potalot)
-- This ensures clarity and avoids confusion when recording results and statistics
+**Failure to Confirm Without Raising a Grievance:**
 
-**Both captains must sign** Unless disputing result and couldn't resolve it amicably on the night between the two captains. (see Part 6 - Grievances)
-
-### Captain Signature Requirements
-
-**Purpose of Signing:**
-- By signing the scorecard, a captain confirms the result is accurate and accepted
-- Signing waives the right to dispute the match result later (except for conduct issues)
-
-**Refusing to Sign:**
-- Refusing to sign the scorecard implies the captain is disputing the result
-- A captain who refuses to sign is expected to raise a grievance by midnight the following day
-- The opposing captain should still sign and submit the scorecard as normal
-
-**Failure to Sign Without Raising a Grievance:**
-
-Captains who refuse to sign the scorecard but then fail to raise a grievance delay result processing and create unnecessary administrative burden. The following escalating penalties apply:
+Teams that dispute or do not confirm a result, but then fail to raise a grievance, delay result processing and create unnecessary administrative burden. The following escalating penalties apply:
 
 | Offence | Penalty |
 |---------|---------|
@@ -591,13 +588,18 @@ Captains who refuse to sign the scorecard but then fail to raise a grievance del
 | 3rd offence | £10 fine + 1 league point deduction |
 | 4th+ offence | Committee discretion (may include suspension) |
 
-**Note:** Offences are tracked against the **team**, not the individual captain. Changing who acts as captain does not reset the count.
+**Note:** Offences are tracked against the **team**, not the individual. Changing who acts as captain or digital delegate does not reset the count.
 
-**Alternative Signatory:**
-- If the captain is not present at the end of the match, any other signed-in registered player from that team may sign the scorecard on behalf of the captain
-- This does not remove the captain's overall responsibility for their team's conduct and administration
+### If RackEmApp Is Not Available
 
-### Incorrectly Filled Scorecards
+If neither team can use RackEmApp on the night because of an outage or lack of signal:
+- The match still goes ahead
+- Both captains write down their full line-ups and exchange them at the same time, so they remain blind
+- Both captains keep a note of each frame result
+- The scorecard must be completed and confirmed in RackEmApp as soon as it is available, and by the normal deadline
+- The Committee must be told on the night, and may extend the deadline if the problem continues
+
+### Scorecard Errors
 
 **Scorecard Errors - Player Frame Positions**
 
@@ -613,7 +615,7 @@ If a scorecard is submitted with players playing in incorrect frame positions (v
 **If player played two singles but NOT in S1-S4 + S7-S8 combination:**
 - Both frames played by that player are **awarded to the opponents**
 - **£10 fine** to the offending team
-- Team captain responsible for ensuring correct completion
+- Team captain responsible for ensuring the line-up is correct
 
 **If more than 2 players played two singles frames:**
 - All additional players' frames are **awarded to the opponents**
@@ -628,42 +630,36 @@ If a scorecard is submitted with players playing in incorrect frame positions (v
 
 | Error Type | Penalty | Resolution |
 |------------|---------|------------|
-| **Minor errors** (misspelled name, wrong date) | None | Accepted as submitted |
-| **Missing signatures** | Warning first time; £5 fine repeat | Must be resubmitted with signatures |
-| **Missing frame results** | £5 fine | Must be resubmitted with complete results |
-| **Incorrect total score** | None if frame results clear | Committee will correct based on frame results |
-| **Player names don't match registration** | Committee review | May be treated as unregistered player (£10 + frames awarded) |
-| **Completely illegible** | £5 fine | Must resubmit legible version |
+| **Wrong frame result confirmed by mistake** | None if both captains agree | Both captains contact the Committee, who will correct it |
+| **Wrong player selected by mistake** | Committee review | May be treated as an ineligible player or line-up breach |
 
 **Captain Responsibility:**
-- Both captains are responsible for ensuring the scorecard is filled in correctly before signing
-- Signing an incorrectly completed scorecard waives that captains right to question the result after the match.
-- Captains should verify player frame positions comply with the two-singles rule before the matches commence and before signing the card.
+- Both captains are responsible for ensuring the scorecard is correct before confirming
+- Confirming an incorrect scorecard waives that captain's right to question the result after the match
+- Captains should verify player frame positions comply with the two-singles rule before locking in their line-up and before confirming the result
 
 **Committee Review:**
 - The Committee will review all reported scorecard errors
-- Evidence should be provided (photo of scorecard)
+- Evidence should be provided where available
 - Committee decision on penalties is final
 
-### Submission Requirements
+### Submission Deadline
 
-**Who Submits:**
-- **WINNING team** submits (including walkovers)
-- For **drawn matches:** HOME team submits
+**Who:** The home team submits the result in RackEmApp and the away team approves it
 
-**How:** Clear, legible photo of completed result sheet to Divisional WhatsApp group
-
-**Deadline:** 15:00 (3pm) the day following the match
+**When:** On the night wherever possible, and no later than **15:00 (3pm) the day following the match**
 
 **Walkover Submissions:**
-- Attending team must complete and submit card even though match not played or was cancelled
+- The attending team must complete and submit the scorecard even though the match was not played or was cancelled
 - List all players who were present and ready to play (or available if cancellation notified in advance)
 - Allocate players to frame positions as if match had been played
 - Players listed in first frame positions (S1-S4) receive both attendance and win points for Player of the Year
 - **Committee will not remind captains** - this is captain's responsibility
-- No card submitted = no Player of the Year points for any attending players
+- No scorecard submitted = no Player of the Year points for any attending players
 
 ### Penalties for Late Submission
+
+These fines apply to the team responsible for submitting the result: the home team, or the attending team for a walkover. If the result has been submitted but the away team has not confirmed it, the penalties for failure to confirm apply to the away team instead.
 
 | Timing | Fine | Additional Action |
 |--------|------|-------------------|
@@ -809,7 +805,7 @@ Once any fixture between two teams has been rescheduled, no further fixtures bet
 
 ### Home Team Requirement
 
-For all home league matches, the home team is required to provide food for both teams on match night.
+For all home league matches, the home team is required to provide some form of food for both teams on match night.
 
 - Food provision for cup matches is at the discretion of the home team
 - Failure to provide food for a league match will result in a **£10 fine** per occurrence
@@ -935,6 +931,8 @@ If a team fails to fulfil a fixture and the home team had prepared food in advan
 
 **Referees must give full attention to the frame they are refereeing**
 
+**Digital scorecards:** This includes RackEmApp. A captain or digital delegate who is refereeing must update the scorecard before or after the frame, not during it.
+
 **Failure results in:**
 - Frame awarded to opponents
 - £10 fine to team providing that referee
@@ -1023,7 +1021,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 
 **General Format**
 - All competitions played under UK Blackball Rules unless otherwise stated
-- Results must be submitted in the same manner as league fixtures (photo of result sheet to Divisional WhatsApp group by 15:00 next day)
+- Results must be submitted in the same manner as league fixtures (in RackEmApp by 15:00 next day)
 - Same penalties apply for late submission
 - **All individual competition finals: Race to 4 (best of 7 frames)** unless otherwise stated below
 - **Team competition finals: Standard league format** (4 singles, 2 doubles, 4 singles)
@@ -1031,7 +1029,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 
 **Minimum Entries**
 - Individual competitions (singles, pairs) require a minimum of 8 entries to proceed
-- Team competitions (Shield) proceed regardless of entry numbers
+- Team competitions proceed regardless of entry numbers
 - If minimum not met, entry fees will be refunded
 
 **Venue & Timing**
@@ -1064,30 +1062,9 @@ The requirement to have played in a minimum number of league or cup matches (as 
 **Format**
 - Knockout competition
 - All matches follow standard league format: 4 singles, 2 doubles, 4 singles (10 frames)
-- Signing-in and team sheet rules identical to league matches (see Section 4.1 and 4.2)
-
-### 5.3(a) Split Scorecard Procedure
-
-To ensure fairness and prevent tactical matchmaking based on knowledge of the opposition's lineup, all team cup matches (Darren Henshaw KO Shield, Premier Division Cup, and Division 1 Cup) use a split scorecard procedure for completing the lineup.
-
-**Procedure:**
-1. Before the match, the scorecard is split or folded down the centre so that each team's half is concealed from the other
-2. Both captains complete their team's S1–S4 and P1 positions on their respective halves simultaneously, ensuring neither can see the other's lineup
-3. Once both captains have completed their half, the card is brought together and both lineups are revealed at the same time
-4. The standard signing-in deadlines from Section 4.2 still apply: minimum 5 players signed in for the home team by 20:20, away team by 20:25
-
-**Key Rules:**
-- Neither captain may view the opponent's lineup before completing their own
-- Any deliberate attempt to view the opponent's lineup before completing your own is a breach of this rule and the spirit of the game (Section 4.10)
-
-**Penalty for Breach:**
-
-Where a captain views the opposition's lineup before completing their own, the Committee may at its discretion:
-- Award any or all of the affected frames (S1–S4, P1) to the opposing team
-- Issue a £10 fine to the offending team
-- Take further action under Section 4.9 (Conduct) if the breach is considered deliberate
-
-**Note:** The split scorecard procedure applies throughout the entire match. For remaining frames (P2, S5–S8), both teams must either complete their respective selections simultaneously without sight of the opponent's choice, or declare their player for each frame on a frame-by-frame basis. At no point should either captain be able to select a player in response to knowing who the opposition has already nominated.
+- Line-up rules identical to league matches (see Sections 4.1 and 4.2)
+- Both line-ups are completed blind and in full before the match starts, as in league matches (see Section 4.2)
+- Teams beaten in the first round enter the Plate Competition (see Section 5.14)
 
 **Draw**
 - Conducted by a Committee member, witnessed by at least one other Committee or League member
@@ -1096,7 +1073,7 @@ Where a captain views the opposition's lineup before completing their own, the C
 
 **Tie-breaker**
 - If match finishes 5-5, ONE additional frame played
-- Any signed-in player eligible for this frame, even if they've already played two singles frames
+- Any player named in the line-up and present is eligible for this frame, even if they've already played two singles frames
 - Sudden death: winner of this frame wins the match
 - Committee may amend this format if circumstances require
 
@@ -1118,7 +1095,7 @@ Where a captain views the opposition's lineup before completing their own, the C
 **Scoring System**
 
 **Attendance Point (1 point):**
-- Awarded for being signed in on the match sheet **and** playing at least one frame
+- Awarded for being named in the line-up **and** playing at least one frame
 - Simply attending the venue without playing does **not** earn an attendance point
 
 **Win Points (2 points):**
@@ -1130,7 +1107,13 @@ Where a captain views the opposition's lineup before completing their own, the C
 - If you **only** play doubles (no singles): your doubles frame is your qualifying frame
 - Singles always takes priority over doubles for POY purposes
 
+**Forfeited Frames:**
+- If a player is present and named in a frame that their opponents forfeit, it counts as a frame played and won for Player of the Year points
+- They receive the attendance point, plus the win points if it is their qualifying frame
+- A player who forfeits a frame by not being present receives no points for it
+
 **Examples:**
+- Player is named in S3 and their opponent forfeits → 3 points (1 attendance + 2 win)
 - Player plays S3 and wins → 3 points (1 attendance + 2 win)
 - Player plays S3 and loses → 1 point (attendance only)
 - Player plays P1 only and wins → 3 points (1 attendance + 2 win)
@@ -1333,12 +1316,13 @@ Where a captain views the opposition's lineup before completing their own, the C
 **Format**
 - Knockout competition
 - All matches follow the standard league format: 4 singles, 2 doubles, 4 singles (10 frames total)
-- Signing-in and team sheet rules are identical to league matches (see Sections 4.1 and 4.2)
-- The split scorecard procedure applies to all matches in this competition (see Section 5.3(a))
+- Line-up rules are identical to league matches (see Sections 4.1 and 4.2)
+- Both line-ups are completed blind and in full before the match starts, as in league matches (see Section 4.2)
+- Teams beaten in the first round enter the Plate Competition (see Section 5.14)
 
 **Tie-Breaker**
 - If a match finishes 5–5, ONE additional sudden-death frame is played
-- Any signed-in player is eligible for this frame, even if they have already played two singles frames
+- Any player named in the line-up and present is eligible for this frame, even if they have already played two singles frames
 - The winner of this frame wins the match
 - The Committee may amend this format if circumstances require
 
@@ -1354,7 +1338,7 @@ Where a captain views the opposition's lineup before completing their own, the C
 **Trophies**
 - Winners: returnable perpetual trophy (retained for 1 year) + individual trophies for each team member
 - Runners-up: individual trophies for each team member
-- Returnable trophy conditions apply as per Section 5.14 (Returnable Trophies)
+- Returnable trophy conditions apply as per Section 5.15 (Returnable Trophies)
 
 **Note:** Competition format subject to change at Committee discretion based on entries, venue availability, or time constraints.
 
@@ -1368,12 +1352,13 @@ Where a captain views the opposition's lineup before completing their own, the C
 **Format**
 - Knockout competition
 - All matches follow the standard league format: 4 singles, 2 doubles, 4 singles (10 frames total)
-- Signing-in and team sheet rules are identical to league matches (see Sections 4.1 and 4.2)
-- The split scorecard procedure applies to all matches in this competition (see Section 5.3(a))
+- Line-up rules are identical to league matches (see Sections 4.1 and 4.2)
+- Both line-ups are completed blind and in full before the match starts, as in league matches (see Section 4.2)
+- Teams beaten in the first round enter the Plate Competition (see Section 5.14)
 
 **Tie-Breaker**
 - If a match finishes 5–5, ONE additional sudden-death frame is played
-- Any signed-in player is eligible for this frame, even if they have already played two singles frames
+- Any player named in the line-up and present is eligible for this frame, even if they have already played two singles frames
 - The winner of this frame wins the match
 - The Committee may amend this format if circumstances require
 
@@ -1389,11 +1374,38 @@ Where a captain views the opposition's lineup before completing their own, the C
 **Trophies**
 - Winners: returnable perpetual trophy (retained for 1 year) + individual trophies for each team member
 - Runners-up: individual trophies for each team member
-- Returnable trophy conditions apply as per Section 5.14 (Returnable Trophies)
+- Returnable trophy conditions apply as per Section 5.15 (Returnable Trophies)
 
 **Note:** Competition format subject to change at Committee discretion based on entries, venue availability, or time constraints.
 
-## 5.14 Returnable Trophies
+## 5.14 Plate Competition
+
+**Eligibility**
+- One combined plate for teams beaten in the first round of the Darren Henshaw KO Shield, the Premier Division Cup or the Division 1 Cup
+- The first round includes any preliminary round. The Committee will confirm which matches count as first-round matches when each draw is published
+- Qualifying teams are entered automatically
+- Each team is entered once only, even if beaten in the first round of more than one competition
+- Player eligibility is the same as for the Premier Division Cup and Division 1 Cup
+
+**Format**
+- Knockout competition, with teams from all divisions in one draw
+- All matches follow the standard league format: 4 singles, 2 doubles, 4 singles (10 frames total)
+- Line-up rules are identical to league matches (see Sections 4.1 and 4.2)
+
+**Tie-Breaker**
+- If a match finishes 5–5, ONE additional sudden-death frame is played, on the same terms as the other team competitions
+
+**Draw**
+- Conducted by a Committee member, witnessed by at least one other Committee or League member
+- Published via official channels
+- First-drawn team plays at home wherever practical
+
+**Dates, Final & Trophies**
+- The Committee will publish the match dates, final venue and trophy arrangements before the start of the season
+
+**Note:** Competition format subject to change at Committee discretion based on entries, venue availability, or time constraints.
+
+## 5.15 Returnable Trophies
 
 **Responsibility**
 - Individuals, pairs, and teams receiving returnable perpetual trophies are responsible for their safekeeping
@@ -1418,7 +1430,7 @@ Where a captain views the opposition's lineup before completing their own, the C
 - Committee maintains a log of all returnable trophies and current holders
 - Log published on League website and updated after each season
 
-## 5.15 Finals & Presentation Night
+## 5.16 Finals & Presentation Night
 
 ### Schedule
 
@@ -1467,6 +1479,9 @@ Grievances may concern:
 - Breaches of League rules by opponents
 - Venue or equipment issues affecting match fairness
 
+**Not Considered**
+- Any issue arising from captains agreeing to play another frame first because a player had not arrived (see Section 4.2)
+
 **Captain Responsibility**
 - The Committee expects captains to take responsibility for applying rules in good faith
 - Minor issues should be resolved sensibly between captains on match night, in the right spirit
@@ -1477,21 +1492,21 @@ Grievances may concern:
 
 ## 6.2 Match Result Confirmation & Right to Grieve
 
-**Signing the Result Sheet**
-- Both captains must sign the result sheet at the end of every match
-- By signing, captains confirm they accept the match result as recorded
-- Signing the result sheet constitutes acceptance of all frame results, player eligibility, and the final score
-- Signing the result sheet waives the right to later challenge the match result
+**Confirming the Result**
+- Both teams must confirm the result in RackEmApp at the end of every match, through either the captain or the digital delegate
+- By confirming, a team accepts all frame results, player eligibility, and the final score
+- Confirming the result waives the right to later challenge the match result
 
 **Exception: Conduct Grievances**
-- Grievances about player conduct, behaviour, or actions during the match may still be raised even if the result sheet has been signed
+- Grievances about player conduct, behaviour, or actions during the match may still be raised even if the result has been confirmed
 - Examples: abusive behaviour, intimidation, damage to property, serious unsporting conduct
 
-**Refusing to Sign**
-- If a captain refuses to sign the result sheet, they must:
-  1. Notify the Committee of their grievance by midnight on the day following the match (see Section 6.3)
-- The opposing captain should still sign and submit the result sheet as normal
-- Refusing to sign does NOT automatically invalidate the result; the Committee will determine the outcome
+**Disputing the Result**
+- If a captain does not accept the result, they must:
+  1. Register a dispute in RackEmApp instead of confirming the result
+  2. Notify the Committee of their grievance by midnight on the day following the match (see Section 6.3)
+- The other team should still confirm the result as normal
+- A dispute does NOT automatically invalidate the result; the Committee will determine the outcome
 
 ## 6.3 Grievance Submission Deadline
 
@@ -1521,7 +1536,7 @@ Grievances may concern:
 **Step 2: Contact from Divisional Representative**
 - The divisional representative will contact the captain directly (phone call, private message, or in person)
 - Captain will provide full details of the grievance
-- Captain should provide any evidence: photos, witness statements, result sheets, etc.
+- Captain should provide any evidence: photos, witness statements, scorecard details, etc.
 
 **Evidence Requirements**
 - Evidence should be clear, factual, and relevant
@@ -1633,26 +1648,22 @@ Grievances may concern:
 | Playing for second team while registered elsewhere | £50 | Player suspended; potential expulsion |
 | Vexatious transfer request (1st offence) | £10 | Written warning |
 | Vexatious transfer request (repeat) | £25 | Potential suspension at Committee discretion |
-| Fewer than 5 players signed by deadlines | £10 | Frame(s) forfeited per Section 4.2 |
+| Fewer than 5 players present, or line-up not locked in, by deadlines | £10 | Frame(s) forfeited per Section 4.2 |
 | Not ready to start by 20:45 | £10 | First two frames forfeited |
 | Not ready to start by 21:00 | £10 | Entire match awarded to opponents (10-0) |
-| Breach of signing-in or doubles declaration rules | £10 | Affected frame(s) awarded to opponents |
-| Incorrect frame positions on scorecard | £10 | Both frames of affected player awarded to opponents |
+| Breach of line-up rules, including viewing the opposition's line-up early | £10 | Affected frame(s) awarded to opponents |
+| Named player not present when frame is called | None | Frame forfeited |
+| Incorrect frame positions in line-up | £10 | Both frames of affected player awarded to opponents |
 | More than 2 players play two singles | £10 | Extra players' frames awarded to opponents |
-| Missing signatures (first time) | Warning | Must resubmit with signatures |
-| Missing signatures (repeat) | £5 | Must resubmit with signatures |
-| Captain not signing without raising grievance (1st) | Warning | None |
-| Captain not signing without raising grievance (2nd) | £10 | None |
-| Captain not signing without raising grievance (3rd) | £10 | 1 league point deduction |
-| Captain not signing without raising grievance (4th+) | Committee discretion | May include suspension |
-| Missing frame results | £5 | Must resubmit complete |
-| Completely illegible scorecard | £5 | Must resubmit legible version |
-| Failure to submit result sheet by 15:00 next day | £5 | None (unless deadline missed again) |
-| Failure to submit result sheet by 20:00 Friday | £10 | Committee may void/award match |
+| Team not confirming result without raising grievance (1st) | Warning | None |
+| Team not confirming result without raising grievance (2nd) | £10 | None |
+| Team not confirming result without raising grievance (3rd) | £10 | 1 league point deduction |
+| Team not confirming result without raising grievance (4th+) | Committee discretion | May include suspension |
+| Failure to submit result in RackEmApp by 15:00 next day | £5 | None (unless deadline missed again) |
+| Failure to submit result in RackEmApp by 20:00 Friday | £10 | Committee may void/award match |
 | Failure to provide referee when required | £10 | Frame awarded to opponents |
 | Referee using phone / not paying attention | £10 | Frame awarded to opponents |
 | No usable cue rest provided | £10 | None (per occurrence) |
-| HOME team fails to provide official scorecard | £10 | Per occurrence; can submit on paper |
 | HOME team fails to provide food for league match | £10 | None (per occurrence) |
 | Non-attendance at AGM/EGM without notice | £10 per team | None |
 | Non-attendance at 1st delegates meeting | £25 per team | None |
@@ -1692,7 +1703,7 @@ Grievances may concern:
 
 ### Frame Forfeiture
 - Individual frames awarded to opponents
-- Applied for: ineligible players, referee failures, signing-in breaches, referee phone use, incorrect frame positions
+- Applied for: ineligible players, referee failures, line-up breaches, named players not present, referee phone use, incorrect frame positions
 
 ### Result Voiding
 - Match result removed from records entirely
@@ -1720,14 +1731,12 @@ Grievances may concern:
 | Start of season registration window closes | 7 days before first fixture |
 | New player registration (mid-season) | Midnight (23:59) Tuesday |
 | Players present at venue | 20:15 |
-| Home team signed in (minimum 5) | 20:20 |
-| Away team signed in (minimum 5) | 20:25 |
+| Both full line-ups locked in on RackEmApp | 20:25 |
 | Match must start | 20:30 |
 | Last chance to start (or forfeit 2 frames + fine) | 20:45 |
 | Last chance to start (or forfeit match) | 21:00 |
-| Doubles pairs declared | Before first doubles frame |
-| Result sheet submitted | 15:00 next day |
-| Result sheet deadline (£10 fine) | 20:00 Friday |
+| Result submitted in RackEmApp | 15:00 next day |
+| Final result deadline (£10 fine) | 20:00 Friday |
 | Grievance submission (match result disputes) | Midnight day after match |
 | Conduct grievances | 48 hours (ideally) |
 | Fine payment | 14 days from issue |
@@ -1746,7 +1755,8 @@ Grievances may concern:
 | Playing suspended player | All frames involving that player |
 | Player in wrong frame positions (two singles) | Both frames that player played |
 | More than 2 players play two singles | Frames of extra players |
-| Breach of signing-in rules | Affected frame(s) |
+| Named player not present when frame is called | That frame |
+| Breach of line-up rules | Affected frame(s) |
 | Failure to provide referee | That frame |
 | Referee not paying attention | That frame |
 | Injury to doubles player | That doubles frame |
@@ -1758,6 +1768,7 @@ Grievances may concern:
 | Darren Henshaw Shield | N/A (all teams) | Full match (10 frames) | Full team entries |
 | Premier Division Cup | N/A (Premier teams) | Full match (10 frames) | Premier Division teams only |
 | Division 1 Cup | N/A (Div 1 teams) | Full match (10 frames) | Division 1 teams only |
+| Plate Competition | N/A (first-round losers) | Full match (10 frames) | First-round losers of all team competitions |
 | Alan Pointer Trophy | N/A (one per team) | Race to 4 (best of 7) | Top points scorer from each team |
 | Jeff Fuller Singles | 8 | Race to 4 (best of 7) | Open to all registered players |
 | Henry Thorpe Pairs | 8 | Race to 4 (best of 7) | Partners from same team |
@@ -1773,4 +1784,4 @@ All competitions require: registered player, 4+ league matches played, entry fee
 
 **END OF REGULATIONS**
 
-*These regulations are issued by the BDPL Committee and take effect from February 2026.*
+*These regulations are issued by the BDPL Committee and take effect from February 2027.*

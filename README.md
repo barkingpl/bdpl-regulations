@@ -6,21 +6,23 @@ Official regulations and reference documents for the Barking and District Pool L
 
 | Document | Description |
 |----------|-------------|
-| [Full Regulations](regulations-full.md) | Complete official regulations for the 2026 season |
+| [Full Regulations](regulations-full.md) | Complete official regulations for the 2027 season |
 | [Captain's Quick Start Guide](regulations-quickstart.md) | Essential information every captain needs to know |
 | [Fines & Disciplinary Guide](fines-guide.md) | Complete reference of all fines and penalties |
-| [2026 Season Schedule](schedule-2026.md) | Full fixture list and key dates |
+| [Scorecard Quick Reference](scorecard-quick-reference.md) | Filling in the digital scorecard on RackEmApp |
+| [2026 Season Schedule](schedule-2026.md) | Last season's fixture list and key dates (2027 schedule to follow) |
 
 ## Quick Links
 
-- **Match night deadline:** 20:30 (5 players signed in)
+- **Line-ups locked in on RackEmApp:** 20:25 (whole card, both teams blind)
+- **Match start:** 20:30 (minimum 5 players present)
 - **Not ready by 20:45:** S1 & S2 forfeited + £10 fine
 - **Not ready by 21:00:** Match awarded 10-0 + £10 fine
-- **Results deadline:** Tuesday 23:59 following match
+- **Results deadline:** 15:00 next day, confirmed by both teams in RackEmApp
 
-## Season 2026
+## Season 2027
 
-The 2026 season begins in February 2026.
+The 2027 season begins in February 2027.
 
 ## Contact
 
@@ -28,4 +30,4 @@ For queries about these regulations, contact the BDPL Committee via the division
 
 ---
 
-*Document Version: 1.0 | Effective: February 2026*
+*Document Version: 2.0 | Effective: February 2027*

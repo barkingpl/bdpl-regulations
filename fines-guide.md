@@ -1,4 +1,4 @@
-# BDPL 2026 — Fines & Disciplinary Guide
+# BDPL 2027 — Fines & Disciplinary Guide
 
 Complete reference of all penalties. Use Ctrl+F / Cmd+F to search.
 
@@ -20,20 +20,33 @@ Complete reference of all penalties. Use Ctrl+F / Cmd+F to search.
 
 | Offence | Fine | What Else Happens |
 |---------|------|-------------------|
-| Fewer than 5 players signed by 20:30 | **£10** | Frames forfeited |
+| Fewer than 5 players present by 20:15 | **£10** | Frames forfeited |
+| Full line-up not locked in on RackEmApp by 20:25 | **£10** | Frames forfeited |
 | Not ready by **20:45** | **£10** | S1 & S2 forfeited (start 2-0 down) |
 | Not ready by **21:00** | **£10** | Entire match awarded 10-0 |
-| Line-up/signing breach | **£10** | Affected frames awarded to opponents |
-| Doubles declaration breach | **£10** | Doubles frames awarded to opponents |
+| Line-up breach (including viewing the opposition's line-up early) | **£10** | Affected frames awarded to opponents |
+| Named player not there when frame is called | None | Frame forfeited |
 
 ---
 
-### Result Submission
+### Result Submission (RackEmApp)
+
+| Offence | Fine | What Else Happens |
+|---------|------|-------------------|
+| Result not submitted by **15:00 next day** | **£5** | None |
+| Result not submitted by **20:00 Friday** | **£10** | Committee may void or award the match |
+| Result not confirmed and no grievance raised: 1st offence | Warning | None |
+| 2nd offence | **£10** | None |
+| 3rd offence | **£10** | 1 league point deducted |
+| 4th offence onwards | Committee discretion | May include suspension |
+
+---
+
+### Food
 
 | Offence | Fine |
 |---------|------|
-| Late result (after Tuesday 23:59) | **£10** |
-| Using unofficial scorecard (away team) | Warning first, then **£10** |
+| Home team provides no food for a league match | **£10** |
 
 ---
 
@@ -54,16 +67,10 @@ Complete reference of all penalties. Use Ctrl+F / Cmd+F to search.
 
 | Offence | Deduction |
 |---------|-----------|
-| Home team cannot provide official scorecard | **1 league point** per occurrence |
+| Result not confirmed and no grievance raised (3rd offence) | **1 league point** |
 | Missing 2nd delegates meeting | **1 league point** |
 
-### Scorecard Point Deduction Examples
 
-| Match Result | Normal Points | Without Official Scorecard |
-|--------------|---------------|---------------------------|
-| Win | 2 points | **1 point** |
-| Draw | 1 point | **0 points** |
-| Loss | 0 points | **-1 point** |
 
 ---
 
@@ -75,7 +82,7 @@ Complete reference of all penalties. Use Ctrl+F / Cmd+F to search.
 | Not ready by 21:00 | All 10 frames (match 10-0) |
 | Unregistered player played | All frames involving that player |
 | Line-up breach (wrong positions) | Affected frames |
-| Doubles pairing breach | Affected doubles frames |
+| Named player not there when frame is called | That frame |
 
 ---
 
@@ -115,7 +122,7 @@ Exploiting loopholes or acting contrary to the spirit of the rules may result in
 
 - **Committee decisions are final**
 - **There is no appeals process**
-- Grievances should be raised in Divisional WhatsApp first
+- Captains start a grievance by posting in the Divisional WhatsApp, with **no details in the group**
 
 ---
 
@@ -125,4 +132,4 @@ Contact the Committee via official channels to arrange payment.
 
 ---
 
-*BDPL 2026 — Fines Guide v1.0*
+*BDPL 2027 — Fines Guide v2.0*

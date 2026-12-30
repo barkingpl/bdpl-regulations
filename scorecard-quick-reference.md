@@ -28,15 +28,16 @@ The league uses a **4-2-4 format**:
 
 ---
 
-## Signing In
+## Before the Match: Line-ups
+
+There is no signing in. Each captain, or their digital delegate, names their players in RackEmApp.
 
 ### Deadlines
 
 | Time | Requirement |
 |------|-------------|
-| **20:15** | All players should be at venue |
-| **20:20** | Home team signed in (minimum 5 players) |
-| **20:25** | Away team signed in (minimum 5 players) |
+| **20:15** | Minimum 5 players per team at venue |
+| **20:25** | Both full line-ups locked in on RackEmApp |
 | **20:30** | Match must start |
 
 ### Late Penalties
@@ -46,24 +47,17 @@ The league uses a **4-2-4 format**:
 | **Not ready by 20:45** | Forfeit S1 and S2 + £10 fine |
 | **Not ready by 21:00** | Forfeit entire match (10-0) + £10 fine |
 
-### How to Sign In
+### How It Works
 
-- Each player writes their name legibly in the Name column
-- Each player signs in the Signature column next to their name
-- Players must be signed in by the deadline to be eligible to play
+- Fill in the **whole line-up** before the match starts: S1-S8, P1 and P2
+- Line-ups are **blind**. They are revealed only when both teams have locked theirs in
+- Once locked in, a line-up cannot be changed, except for an agreed doubles substitution for injury or illness
 
-### What Must Be Filled In By Deadline
+### Players Running Late
 
-By 20:20 (home) / 20:25 (away), the scorecard must have:
-- Minimum 5 players signed in
-- **S1-S4** fully populated with player names
-- **P1** fully populated (both players in your pair named)
-
-### Remaining Frames
-
-- **P2, S5, S6, S7, S8** may be filled in frame by frame as the match progresses
-- Players must sign the card before starting their frame
-- Additional players (6-12) may arrive during the match and play, provided they sign the card before starting their frame
+- You can name players who have not arrived yet, as long as 5 are present to start
+- If a named player is not there when their frame is called, that frame is **forfeited**
+- The two captains may agree to play another frame first. The Committee will not consider any grievance or dispute about this, and its position will be that the frame should have been forfeited
 
 ---
 
@@ -71,21 +65,23 @@ By 20:20 (home) / 20:25 (away), the scorecard must have:
 
 ### Recording Frame Results
 
-- Mark an **X** in the Win column for the winning player/pair
+- The **home** team enters the winner of each frame
+- The **away** team approves it, or leaves it unapproved until any mistake is sorted out
+- If you are refereeing, update the scorecard before or after the frame, not during it
 
 ### Optional Stat Tracking
 
-If a player wants break and dish or reverse dish tracked, mark the Win column with:
+If a player wants a break and dish or reverse dish tracked, record it when entering the frame result:
 
-| Mark | Meaning |
+| Stat | Meaning |
 |------|---------|
-| **B** | Break and dish (broke and cleared the table) |
-| **R** | Reverse dish (opponent broke, you cleared the table) |
+| **Break dish** | Broke and cleared the table |
+| **Reverse dish** | Opponent broke, you cleared the table |
 
 ### Player Positioning Rules (6-12 Players)
 
 - **S1-S4:** Four different players play the first four singles
-- **P1-P2:** Doubles pairs must be declared before the first doubles frame begins
+- **P1-P2:** Two doubles pairs, named with the rest of the line-up. No player can play in both
 - **S5-S8:** Four players play the last four singles
 - **Two singles option:** A captain may give up to two players a second singles frame. If so, these players must play their first singles in S1-S4 and their second in S7 or S8
 - **Restriction:** Players who play two singles frames **cannot** also play doubles
@@ -95,27 +91,25 @@ If a player wants break and dish or reverse dish tracked, mark the Win column wi
 If your team has only 5 players:
 
 - You start **2-0 down**
-- **P2** is forfeited (write "Forfeit" for both player names)
-- **S6** is forfeited (write "Forfeit" for player name)
+- **P2** is forfeited (select "Forfeit Frame" for both teams)
+- **S6** is forfeited (select "Forfeit Frame" for both teams)
 - Your 5 players fill S1-S4, P1, S5, S7, S8
 
 ---
 
 ## End of Match
 
-### Captain Signatures
+### Confirming the Result
 
-Both captains **must** sign the scorecard at the end of the match. By signing, captains confirm:
+The home team submits the final result and the away team approves it. The captain or digital delegate can do this for each team. By confirming, the team accepts that:
 
 - The result is accurate
 - All players were eligible
-- They accept the final score
+- The final score is correct
 
-**Important:** Signing waives the right to dispute the match result later (except for conduct issues).
+**Important:** Confirming waives the right to dispute the match result later (except for conduct issues).
 
-### Final Score
-
-Write the total frames won by each team in the Final Score boxes at the bottom.
+If you do not accept the result, register a dispute in RackEmApp instead of confirming, and raise a grievance by midnight the next day.
 
 ---
 
@@ -127,7 +121,7 @@ Write the total frames won by each team in the Final Score boxes at the bottom.
 | **After 15:00** | £5 fine |
 | **After 20:00 Friday** | £10 fine + Committee may void/award match |
 
-**How to submit:** Photo of completed scorecard to your Divisional WhatsApp group.
+**How to submit:** Both teams confirm the result in RackEmApp. Paper scorecards and photos are not accepted.
 
 ---
 
@@ -141,9 +135,7 @@ Write the total frames won by each team in the Final Score boxes at the bottom.
 
 ---
 
-## Example Scorecard Explained
-
-The example scorecard shows:
+## Example Line-ups Explained
 
 **Home Team (Team A)** - 6 players available:
 - Players 1-4 play S1-S4 (first singles)
@@ -154,7 +146,7 @@ The example scorecard shows:
 
 **Away Team (Team B)** - Only 5 players available:
 - Starts 2-0 down
-- P2 and S6 marked as "Forfeit"
+- P2 and S6 marked as forfeited
 - 5 players fill remaining frames
 
 **Result:** 5-5 draw (each team gets 1 point)
@@ -167,11 +159,9 @@ The example scorecard shows:
 |--------|----------|
 | New player registration | Midnight (23:59) Tuesday |
 | Players at venue | 20:15 |
-| Home team signed in | 20:20 |
-| Away team signed in | 20:25 |
+| Both full line-ups locked in on RackEmApp | 20:25 |
 | Match starts | 20:30 |
 | Late penalty (2 frames) | 20:45 |
 | Late penalty (full match) | 21:00 |
-| Doubles pairs declared | Before first doubles frame |
-| Result submitted | 15:00 next day |
+| Result confirmed in RackEmApp | 15:00 next day |
 | Late submission fine | 20:00 Friday |
