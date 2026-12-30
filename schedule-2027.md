@@ -95,7 +95,7 @@
 - **Minimum match attendance for 2027: to be confirmed by the Committee**
 - League and team knockout matches both count. The Player of the Year table, including cup competitions, is the official record
 - Registered captains are exempt from the minimum
-- There is no Ladies Cup in 2027
+- There is no Ladies Cup or Young Player Cup in 2027
 - **Pat Little Delegates Cup:** players must have personally attended 2 of the 3 delegates meetings. No substitutions or exceptions
 
 ---

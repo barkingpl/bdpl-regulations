@@ -150,7 +150,7 @@ See [Fines Guide](fines-guide.md) for complete list.
 | Henry Thorpe Pairs | Pairs from same team | Race to 4 |
 | Pat Little Delegates Cup | One per team, must have attended 2 of 3 delegates meetings | Race to 4 |
 | Tom McTaggert Trophy | 1 nominee per team | Race to 4 |
-| Seniors/Young Player | Eligible players | Race to 4 |
+| Seniors Cup | Eligible players | Race to 4 |
 
 ---
 

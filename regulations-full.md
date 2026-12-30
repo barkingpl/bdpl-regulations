@@ -1295,6 +1295,8 @@ The requirement to have played in a minimum number of league or cup matches (as 
 
 ## 5.11 Young Player KO Cup
 
+**This competition will not run in 2027.** The rules below are kept for future seasons.
+
 **Eligibility**
 - Open to all registered League players meeting general competition eligibility
 - Player's 21st birthday must fall on or after the date of the competition
@@ -1791,7 +1793,7 @@ Grievances may concern:
 | Tom McTaggert Trophy | N/A | Race to 4 (best of 7) | One per team; cannot also enter Pat Little |
 | Seniors Cup | 8 | Race to 4 (best of 7) | 50+ years old on competition date |
 | Ladies Cup | - | - | Not running in 2027 |
-| Young Player Cup | 8 | Race to 4 (best of 7) | Under 21 on competition date |
+| Young Player Cup | - | - | Not running in 2027 |
 
 All competitions require: registered player, minimum match attendance met (Section 5.1; registered captains exempt), entry fee paid, no suspensions, fines under £30.
 
