@@ -222,7 +222,7 @@ Where a match is cancelled by the opposing team before the attending team has tr
 ### Annual Requirements
 **Registration Fee:** £140 per team (or amount set by Committee at AGM)
 
-**Payment:** Must be paid in full before first fixture
+**Payment:** Must be paid in full by the deadline in the Season Schedule
 
 **Player Numbers:** Must register 6-12 players before season starts
 
@@ -240,8 +240,8 @@ Where a match is cancelled by the opposing team before the attending team has tr
 ### Start of Season Registration
 
 **Registration Window:**
-- The Committee will define a registration window before each season (typically opening 3 weeks before and closing 7 days before the first fixture)
-- Dates will be communicated via official channels
+- The Committee will define a registration window before each season and publish the closing date in the Season Schedule
+- Dates will also be communicated via official channels
 
 **Process:**
 - Captains log into the League website and register their team and players
@@ -1748,7 +1748,8 @@ Grievances may concern:
 | **Action** | **Deadline** |
 |------------|--------------|
 | Transfer request (pre-season) | 10 days before first fixture |
-| Start of season registration window closes | 7 days before first fixture |
+| Start of season registration window closes | Date in Season Schedule |
+| Team registration fee paid | Date in Season Schedule |
 | New player registration (mid-season) | Midnight (23:59) Tuesday |
 | Players present at venue | 20:15 |
 | Both full line-ups locked in on RackEmApp | 20:25 |

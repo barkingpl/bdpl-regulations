@@ -6,6 +6,8 @@
 
 | Date | Event | Notes |
 |------|-------|-------|
+| 13/01/2027 | Pre-season registration closes |  |
+| 20/01/2027 | League fees due | £140 per team |
 | 26/01/2027 | Delegates Meeting 1 & Cup Prelim Draws |  |
 | 03/02/2027 | Week 1 | First fixtures begin |
 | 10/02/2027 | Week 2 |  |
@@ -71,8 +73,8 @@
 
 ### Key Dates
 
-- **Player Transfer Requests:** 24th January 2027
-- **Pre-season Registration Closes:** 27th January 2027
+- **Pre-season Registration Closes:** 13th January 2027
+- **League Fees Due:** 20th January 2027 (£140 per team)
 - **Delegates Meetings:** 26th January, 10th August and 9th November 2027
 - **Player Registration Cutoff:** 1st September 2027 (midnight)
 - **Rescheduled Fixtures Deadline:** 1st September 2027
