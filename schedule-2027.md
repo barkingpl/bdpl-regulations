@@ -23,7 +23,7 @@
 | 05/05/2027 | Darren Henshaw - Quarter Finals & Plate - Round 1 |  |
 | 12/05/2027 | Week 11 |  |
 | 19/05/2027 | Week 12 |  |
-| 26/05/2027 | Plate Catch-up Night | For teams double-booked on 05/05, or an extra round if more than 16 teams enter |
+| 26/05/2027 | Plate Catch-up Night | For teams double-booked on 05/05, or an extra round if more than 16 teams enter. Same night as the Europa League final: Committee to confirm |
 | 02/06/2027 | Week 13 |  |
 | 09/06/2027 | Week 14 |  |
 | 16/06/2027 | Week 15 |  |
@@ -45,7 +45,7 @@
 | 22/09/2027 | Week 23 |  |
 | 29/09/2027 | Henry Thorpe Pairs - Quarter and Semi Finals |  |
 | 06/10/2027 | Week 24 |  |
-| 13/10/2027 | Ladies & Over 50's Cups | Minimum match attendance required (see below) |
+| 13/10/2027 | Over 50's Cup - Round 1 | Minimum match attendance required (see below) |
 | 20/10/2027 | Week 25 |  |
 | 27/10/2027 | Week 26 |  |
 | 03/11/2027 | Week 27 |  |
@@ -62,6 +62,7 @@
 - **Premier Division:** 9 teams. Each team plays 24 matches and has 3 free weeks
 - **Division 1:** 10 teams. Each team plays 27 matches
 - Teams play each other three times: once at home, once away, and a third fixture that is randomly generated as home or away
+- Team fixtures are generated and published in RackEmApp
 
 | Weeks | Fixtures |
 |-------|----------|
@@ -91,7 +92,10 @@
 ### Competition Eligibility Reminder
 
 - The Jeff Fuller Singles and Henry Thorpe Pairs are later in the season than in 2026, so that everyone has had time to reach the minimum match attendance
-- The minimum is set out in Section 5.1 of the [Full Regulations](regulations-full.md)
+- **Minimum match attendance for 2027: to be confirmed by the Committee**
+- League and team knockout matches both count. The Player of the Year table, including cup competitions, is the official record
+- Registered captains are exempt from the minimum
+- There is no Ladies Cup in 2027
 - **Pat Little Delegates Cup:** players must have personally attended 2 of the 3 delegates meetings. No substitutions or exceptions
 
 ---

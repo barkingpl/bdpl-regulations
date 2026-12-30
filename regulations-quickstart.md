@@ -76,7 +76,7 @@ Paper scorecards are no longer accepted.
 - Players can only be registered with ONE team
 
 ### Competition Eligibility
-Most competitions require **4 league matches** played during the season.
+Most competitions have a **minimum match attendance**, published in the [Season Schedule](schedule-2027.md). League and team cup matches both count, and the Player of the Year table is the official record. Registered captains are exempt.
 
 ---
 
@@ -146,11 +146,11 @@ See [Fines Guide](fines-guide.md) for complete list.
 | Division 1 Cup | Division 1 teams | League match format |
 | Plate Competition | Teams that lose their first match in a team competition | League match format |
 | Alan Pointer Trophy | Top scorer per team | Race to 4 |
-| Jeff Fuller Singles | Any player (4+ matches) | Race to 4 |
+| Jeff Fuller Singles | Any player who meets the minimum match attendance | Race to 4 |
 | Henry Thorpe Pairs | Pairs from same team | Race to 4 |
 | Pat Little Delegates Cup | One per team, must have attended 2 of 3 delegates meetings | Race to 4 |
 | Tom McTaggert Trophy | 1 nominee per team | Race to 4 |
-| Seniors/Ladies/Young Player | Eligible players | Race to 4 |
+| Seniors/Young Player | Eligible players | Race to 4 |
 
 ---
 

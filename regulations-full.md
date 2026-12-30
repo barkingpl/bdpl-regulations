@@ -998,10 +998,15 @@ If a team fails to fulfil a fixture and the home team had prepared food in advan
 **Eligibility**
 To enter any League competition, a player must:
 1. Be a currently registered League player in good standing
-2. Have played in at least FOUR (4) - this is defined by the appearance column on the POY table
+2. Have met the minimum match attendance for that competition (see below)
 3. Have paid their competition entry fee in full by the deadline set by the Committee
 4. Not be under suspension
 5. Not have unpaid fines exceeding £30
+
+**Minimum Match Attendance**
+- The Committee sets the minimum number of matches for each season and publishes it in the Season Schedule
+- League matches and team knockout matches (Darren Henshaw KO Shield, Premier Division Cup, Division 1 Cup and Plate Competition) all count
+- The appearance column on the Player of the Year statistics table, including cup competitions, is the **official record** of match attendance
 
 **Captain Attendance Exemption — Competition Eligibility**
 
@@ -1268,6 +1273,8 @@ The requirement to have played in a minimum number of league or cup matches (as 
 
 ## 5.10 Ladies KO Cup
 
+**This competition will not run in 2027.** The rules below are kept for future seasons.
+
 **Eligibility**
 - Open to all registered female League players meeting general competition eligibility
 
@@ -1312,7 +1319,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 **Eligibility**
 - Open to all registered teams competing in the Premier Division in the current season
 - Player eligibility requires the player to be currently registered, not under suspension, and with no unpaid fines exceeding £30
-- The 4+ league matches played requirement applies only for eligibility to participate in the final
+- The minimum match attendance requirement (Section 5.1) applies only for eligibility to participate in the final
 
 **Format**
 - Knockout competition
@@ -1348,7 +1355,7 @@ The requirement to have played in a minimum number of league or cup matches (as 
 **Eligibility**
 - Open to all registered teams competing in Division 1 in the current season
 - Player eligibility requires the player to be currently registered, not under suspension, and with no unpaid fines exceeding £30
-- The 4+ league matches played requirement applies only for eligibility to participate in the final
+- The minimum match attendance requirement (Section 5.1) applies only for eligibility to participate in the final
 
 **Format**
 - Knockout competition
@@ -1783,10 +1790,10 @@ Grievances may concern:
 | Pat Little Delegates Cup | N/A | Race to 4 (best of 7) | Must have attended 2 of 3 delegates meetings; one per team |
 | Tom McTaggert Trophy | N/A | Race to 4 (best of 7) | One per team; cannot also enter Pat Little |
 | Seniors Cup | 8 | Race to 4 (best of 7) | 50+ years old on competition date |
-| Ladies Cup | 8 | Race to 4 (best of 7) | Female players only |
+| Ladies Cup | - | - | Not running in 2027 |
 | Young Player Cup | 8 | Race to 4 (best of 7) | Under 21 on competition date |
 
-All competitions require: registered player, 4+ league matches played, entry fee paid, no suspensions, fines under £30.
+All competitions require: registered player, minimum match attendance met (Section 5.1; registered captains exempt), entry fee paid, no suspensions, fines under £30.
 
 ---
 
