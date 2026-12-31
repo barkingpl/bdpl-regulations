@@ -29,7 +29,7 @@
 | 02/06/2027 | Week 13 |  |
 | 09/06/2027 | Week 14 |  |
 | 16/06/2027 | Week 15 |  |
-| 23/06/2027 | Divisional Cups - Semi Finals & Plate - Quarter Finals | Double-booked Plate matches to be played by agreement before 01/09 |
+| 23/06/2027 | Divisional Cups - Semi Finals & Plate - Quarter Finals | Double-booked Plate matches to be played by 25/08 |
 | 30/06/2027 | Week 16 |  |
 | 07/07/2027 | Week 17 |  |
 | 14/07/2027 | Week 18 |  |
@@ -39,22 +39,24 @@
 | 10/08/2027 | Delegates Meeting 2 |  |
 | 11/08/2027 | Henry Thorpe Pairs - Round 1 | Minimum match attendance required (see below) |
 | 18/08/2027 | Week 21 |  |
-| 25/08/2027 | Week 22 |  |
+| 25/08/2027 | Catch-up Week - Rescheduled Fixtures | No league fixtures. Last free night before the 01/09 deadline. Also for double-booked Plate quarter finals |
 | 01/09/2027 | Cut Off for new player registrations | Midnight deadline. Rescheduled fixtures must be played by this date. No further matches to be rescheduled after this date. |
 | 01/09/2027 | Darren Henshaw - Semi Finals & Plate - Semi Finals |  |
-| 08/09/2027 | Week 23 |  |
+| 08/09/2027 | Week 22 |  |
 | 15/09/2027 | Jeff Fuller Singles - Quarter and Semi Finals |  |
-| 22/09/2027 | Week 24 |  |
+| 22/09/2027 | Week 23 |  |
 | 29/09/2027 | Henry Thorpe Pairs - Quarter and Semi Finals |  |
-| 06/10/2027 | Over 50's Cup - Night 1 | Down to the last 16. Minimum match attendance required (see below) |
-| 13/10/2027 | Week 25 |  |
-| 20/10/2027 | Week 26 |  |
-| 27/10/2027 | Week 27 |  |
-| 03/11/2027 | Over 50's Cup - Night 2 | Last 16 down to the two finalists |
-| 09/11/2027 | Delegates Meeting 3 & Pat Little Delegates Cup | Only players who have personally attended 2 of the 3 meetings |
-| 10/11/2027 | Alan Pointer Cup |  |
-| 17/11/2027 | Tom McTaggart Cup | Each team's POY runner up preferably |
-| **20/11/2027** | **Finals and Presentation Night** | **Mill House Social Club (to be booked)** |
+| 06/10/2027 | Week 24 |  |
+| 13/10/2027 | Over 50's Cup - Night 1 | Down to the last 16. Minimum match attendance required (see below) |
+| 20/10/2027 | Week 25 |  |
+| 27/10/2027 | Week 26 |  |
+| 03/11/2027 | Week 27 |  |
+| 10/11/2027 | Over 50's Cup - Night 2 | Last 16 down to the two finalists |
+| 16/11/2027 | Delegates Meeting 3 & Pat Little Delegates Cup | Only players who have personally attended 2 of the 3 meetings |
+| 17/11/2027 | Alan Pointer Cup |  |
+| 24/11/2027 | Tom McTaggart Cup | Each team's POY runner up preferably |
+| 01/12/2027 | Spare Night | Kept free in case a cup night has to be moved |
+| **04/12/2027** | **Finals and Presentation Night** | **Mill House Social Club (to be booked)** |
 
 ---
 
@@ -77,11 +79,12 @@
 - **Team Registration Closes:** 13th January 2027
 - **Player Registration for Week 1:** 2nd February 2027 (midnight)
 - **League Fees Due:** 17th January 2027, midnight (£140 per team)
-- **Delegates Meetings:** 19th January, 10th August and 9th November 2027
+- **Delegates Meetings:** 19th January, 10th August and 16th November 2027
 - **Player Registration Cutoff:** 1st September 2027 (midnight)
+- **Catch-up Week for Rescheduled Fixtures:** 25th August 2027
 - **Rescheduled Fixtures Deadline:** 1st September 2027
-- **Returnable Trophies Due Back:** 23rd October 2027
-- **Finals Night:** 20th November 2027 at Mill House Social Club
+- **Returnable Trophies Due Back:** 6th November 2027
+- **Finals Night:** 4th December 2027 at Mill House Social Club
 - **AGM:** 14th December 2027
 
 ### Plate Competition
@@ -89,7 +92,7 @@
 - A team enters the Plate if it loses its **first match** in the Darren Henshaw Shield or its Divisional Cup, whether that is a prelim or a first-round match
 - A team that wins a prelim and then loses in the first round does **not** enter through that competition
 - Each team is entered once only
-- If a team has a Plate match and another team competition match on the same night, the other match is played first and the Plate match moves to the Plate Catch-up Night on 26th May, or later in the season is played by agreement before the next Plate round
+- If a team has a Plate match and another team competition match on the same night, the other match is played first and the Plate match moves to the next catch-up night (26th May or 25th August), or is played earlier by agreement
 - The Plate final is played on Finals and Presentation Night
 
 ### Competition Eligibility Reminder

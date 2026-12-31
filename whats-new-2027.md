@@ -38,8 +38,9 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 | Tue 19 January | First delegates meeting and cup prelim draws |
 | Tue 2 February | Register players by midnight to play in Week 1 |
 | Wed 3 February | Week 1 |
+| Wed 25 August | Catch-up week for rescheduled matches |
 | Wed 1 September | Last day for new players and rescheduled matches |
-| Sat 20 November | Finals and Presentation Night |
+| Sat 4 December | Finals and Presentation Night |
 
 See the [2027 Season Schedule](schedule-2027.md) for every date.
 
