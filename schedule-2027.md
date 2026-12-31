@@ -6,7 +6,7 @@
 
 | Date | Event | Notes |
 |------|-------|-------|
-| 13/01/2027 | Team registration closes | Players can still be added up to 24 hours before a fixture starts |
+| 13/01/2027 | Team registration closes | Players can still be added up to midnight on Tuesday 2nd February to play in Week 1 |
 | 17/01/2027 | League fees due | £140 per team. Midnight deadline |
 | 19/01/2027 | Delegates Meeting 1 & Cup Prelim Draws |  |
 | 03/02/2027 | Week 1 | First fixtures begin |
@@ -75,7 +75,7 @@
 ### Key Dates
 
 - **Team Registration Closes:** 13th January 2027
-- **Player Registration for Week 1:** 2nd February 2027, 20:30 (24 hours before the start, as for any fixture)
+- **Player Registration for Week 1:** 2nd February 2027 (midnight)
 - **League Fees Due:** 17th January 2027, midnight (£140 per team)
 - **Delegates Meetings:** 19th January, 10th August and 9th November 2027
 - **Player Registration Cutoff:** 1st September 2027 (midnight)

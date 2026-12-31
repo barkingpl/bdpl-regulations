@@ -29,10 +29,6 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 - **Minimum attendance is now 8 matches** (was 4). League and team cup matches both count, using the Player of the Year table. Registered captains are still exempt.
 - **Pat Little Delegates Cup:** you must personally attend 2 of the 3 delegates meetings. No substitutions or exceptions.
 
-## Registering Players
-
-- Players must be registered at least **24 hours before the fixture starts**, so by **20:30 on Tuesday** for a Wednesday match (was midnight). This includes Week 1.
-
 ## Dates to Remember
 
 | Date | What |
@@ -40,7 +36,7 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 | Wed 13 January | Team registration closes |
 | Sun 17 January | League fees due by midnight (£140 per team) |
 | Tue 19 January | First delegates meeting and cup prelim draws |
-| Tue 2 February | Register players by 20:30 to play in Week 1 |
+| Tue 2 February | Register players by midnight to play in Week 1 |
 | Wed 3 February | Week 1 |
 | Wed 1 September | Last day for new players and rescheduled matches |
 | Sat 20 November | Finals and Presentation Night |

@@ -251,7 +251,7 @@ Where a match is cancelled by the opposing team before the attending team has tr
 
 **Deadline:**
 - Teams must be registered before the registration window closes
-- Captains can still add players after the window closes. The deadline is the same as for any other fixture: a player must be registered at least **24 hours before the fixture starts** to play in it
+- Captains can still add players after the window closes. To play in the first fixture, a player must be registered by **midnight (23:59) on the day before it**
 - Players registered after that are not eligible until the following week's fixture
 
 ### New Player Registration (Mid-Season)
@@ -261,10 +261,10 @@ Where a match is cancelled by the opposing team before the attending team has tr
 **Process:**
 - New players must be entered into the New Player Registration form on the League website
 - The form records the date and time of submission – this is the official record of when the player was registered
-- Registration must be submitted at least **24 hours before the fixture starts** for the player to be eligible. For a Wednesday fixture starting at 20:30, that is **20:30 on Tuesday**
+- Registration must be submitted by **midnight (23:59) on Tuesday** for the player to be eligible for the Wednesday fixture
 - Players registered after this deadline are not eligible until the following week's fixture
 
-**Example:** A captain submits a new player registration at 21:00 on Tuesday. The player is not eligible for Wednesday's fixture – they must wait until the following Wednesday.
+**Example:** A captain submits a new player registration at 00:15 on Wednesday. The player is not eligible for that night's fixture – they must wait until the following Wednesday.
 
 **Permitted Until:** Three-quarters through the season
 
@@ -288,7 +288,7 @@ Where a match is cancelled by the opposing team before the attending team has tr
 4. New team's captain registers the player via the website
 
 **Timing:**
-- Transfer requests must be submitted at least **24 hours before the first fixture starts**
+- Transfer requests must be submitted by **midnight (23:59) on the day before the first fixture**
 - The player cannot play for the new team until the Committee has processed the transfer and the new team has registered them, so requests should be made as early as possible
 - Mid-season transfers are **not permitted** except in exceptional circumstances at Committee discretion
 
@@ -338,7 +338,7 @@ If a player is removed from a team's roster and subsequently re-registered to th
 
 ### Match Eligibility
 Players must meet ALL of these criteria:
-✓ Registered to their team at least 24 hours before the fixture starts (see Section 3.2)  
+✓ Registered to their team by midnight Tuesday (see Section 3.2)  
 ✓ Not under suspension  
 ✓ No unpaid fines exceeding £30 or outstanding for more than 14 days
 
@@ -1746,9 +1746,10 @@ Grievances may concern:
 | **Action** | **Deadline** |
 |------------|--------------|
 | Team registration window closes | Date in Season Schedule |
-| Player registration (any fixture, including the first) | 24 hours before the fixture starts (20:30 Tuesday for a Wednesday fixture) |
-| Transfer request (pre-season) | 24 hours before the first fixture starts |
+| Player registration for the first fixture | Midnight (23:59) the day before |
+| Transfer request (pre-season) | Midnight (23:59) the day before the first fixture |
 | Team registration fee paid | Date in Season Schedule |
+| New player registration (mid-season) | Midnight (23:59) Tuesday |
 | Players present at venue | 20:15 |
 | Both full line-ups locked in on RackEmApp | 20:25 |
 | Match must start | 20:30 |
