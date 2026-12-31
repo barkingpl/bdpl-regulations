@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BDPL Player Registrations</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 Arial,sans-serif;color:#1c1c1c;background:#f4f5f3}
+header{background:#23422f;color:#fff;padding:20px 16px}
+header h1{margin:0;font-size:22px}
+header p{margin:2px 0 0;color:#d3e0d7}
+header>div,main{max-width:760px;margin:0 auto}
+main{padding:16px}
+label{font-weight:bold;display:block;margin-bottom:6px}
+select{width:100%;font:inherit;padding:11px;border:1px solid #8a948d;border-radius:6px;background:#fff}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.box{background:#fff;border:1px solid #d9ddd9;border-radius:6px;padding:12px}
+.box b{display:block;font-size:24px;line-height:1.2}
+.box span{font-size:14px;color:#4a524d}
+.box.due{background:#fff3d6;border-color:#e2b84c}
+.next{margin:0 0 16px;font-weight:bold}
+section{background:#fff;border:1px solid #d9ddd9;border-radius:6px;padding:14px;margin-bottom:16px}
+h2{font-size:18px;margin:0 0 8px}
+ul{margin:0;padding:0;list-style:none}
+li.reg{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #e6e9e6}
+li.reg:first-child{border-top:0}
+li.reg small{display:block;color:#4a524d;font-size:14px}
+.tag{white-space:nowrap;font-weight:bold;text-align:right}
+.owed{color:#8a4b00}.paid{color:#1f6b3a}.free{color:#4a524d;font-weight:normal}
+.rules{padding-left:20px;list-style:disc}
+a{color:#1f5f3a}
+.msg{padding:14px;background:#fff;border:1px solid #d9ddd9;border-radius:6px;margin:16px 0}
+.demo{background:#fff3d6;border-bottom:1px solid #e2b84c;padding:8px 16px;text-align:center}
+.foot{color:#4a524d;font-size:14px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="demo" id="demo" hidden>Test page with made-up teams and players</div>
+<header><div><h1>Player Registrations</h1><p>Barking and District Pool League</p></div></header>
+<main>
+  <label for="team">Choose your team</label>
+  <select id="team" disabled><option value="">Loading teams...</option></select>
+  <div class="msg" id="msg" role="status" hidden></div>
+
+  <div id="out" hidden>
+    <div class="sum">
+      <div class="box"><b id="total"></b><span>registrations used</span></div>
+      <div class="box"><b id="left"></b><span>free ones left</span></div>
+      <div class="box" id="owedBox"><b id="owed"></b><span>to pay</span></div>
+    </div>
+    <p class="next" id="next"></p>
+    <section>
+      <h2>Registered since the season started</h2>
+      <ul id="list"></ul>
+    </section>
+    <p>Squad list: <a id="squad" target="_blank" rel="noopener">see your registered players on RackEmApp</a></p>
+  </div>
+
+  <section>
+    <h2>How it works</h2>
+    <ul class="rules">
+      <li>Each team gets <span class="nFree">12</span> free registrations a season, including your starting squad.</li>
+      <li>Every registration after that costs <span class="nCharge">£2.50</span>.</li>
+      <li>Removing a player does not give you a free registration back.</li>
+      <li>Registering a player again after removing them counts as a new registration.</li>
+      <li>Register by midnight on Tuesday to play on Wednesday.</li>
+    </ul>
+  </section>
+  <p class="foot" id="updated"></p>
+</main>
+<script>
+// Paste the web app address from Apps Script between the quotes.
+const DATA_URL = 'https://script.google.com/macros/s/AKfycbyvT-xt9c-EV4PncDxyFRPtHE2JqBVRvFUZyH6hlUV7I-R8WpOOGi2NMFMhMtjeCro/exec';
+
+const $ = id => document.getElementById(id);
+const money = n => '£' + Number(n).toFixed(2);
+let data;
+
+const reg = (no, player, when, playFrom, paid) => ({ no, player, when, playFrom, paid, charge: no > 12 ? 2.5 : 0 });
+const DEMO = {
+  updated: '10 Mar 2027, 14:05', free: 12, charge: 2.5,
+  teams: [
+    { name: 'Example Arrows', active: 11, start: 12, total: 14, freeLeft: 0, charged: 5, paid: 2.5, owed: 2.5, page: 'https://www.rackemapp.com/leagues/bdpl', registrations: [
+      reg(13, 'Sam Sample', '9 Feb 2027, 18:20', 'Wed 10 Feb 2027', true),
+      reg(14, 'Terry Test', '3 Mar 2027, 00:15', 'Wed 10 Mar 2027', false)] },
+    { name: 'Example Breakers', active: 11, start: 10, total: 11, freeLeft: 1, charged: 0, paid: 0, owed: 0, page: 'https://www.rackemapp.com/leagues/bdpl', registrations: [
+      reg(11, 'Pat Placeholder', '16 Feb 2027, 21:40', 'Wed 17 Feb 2027', false)] },
+    { name: 'Example Cues', active: 12, start: 12, total: 12, freeLeft: 0, charged: 0, paid: 0, owed: 0, page: 'https://www.rackemapp.com/leagues/bdpl', registrations: [] }
+  ]
+};
+
+function say(text) { $('msg').textContent = text; $('msg').hidden = !text; }
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  e.textContent = text;
+  return e;
+}
+
+function show(name) {
+  const t = data.teams.find(x => x.name === name);
+  $('out').hidden = !t;
+  if (!t) return;
+  $('total').textContent = t.total;
+  $('left').textContent = t.freeLeft;
+  $('owed').textContent = money(t.owed);
+  $('owedBox').classList.toggle('due', t.owed > 0);
+  $('next').textContent = t.freeLeft > 0
+    ? 'Your next registration is free.'
+    : 'Your next registration will be number ' + (t.total + 1) + ' and will cost ' + money(data.charge) + '.';
+  $('list').replaceChildren(...(t.registrations.length ? t.registrations.map(r => {
+    const li = el('li', 'reg', '');
+    const who = el('div', '', r.no + '. ' + r.player);
+    who.append(el('small', '', 'Registered ' + r.when));
+    who.append(el('small', '', 'Can play from ' + r.playFrom));
+    const tag = !r.charge ? el('div', 'tag free', 'Free')
+      : r.paid ? el('div', 'tag paid', money(r.charge) + ' paid') : el('div', 'tag owed', money(r.charge) + ' to pay');
+    li.append(who, tag);
+    return li;
+  }) : [el('li', '', 'No new registrations yet.')]));
+  $('squad').href = /^https:\/\/www\.rackemapp\.com\//.test(t.page) ? t.page : 'https://www.rackemapp.com/leagues/bdpl';
+}
+
+function start(d) {
+  data = d;
+  $('team').replaceChildren(new Option('Select...', ''), ...d.teams.map(t => new Option(t.name, t.name)));
+  $('team').disabled = false;
+  document.querySelectorAll('.nFree').forEach(e => { e.textContent = d.free; });
+  document.querySelectorAll('.nCharge').forEach(e => { e.textContent = money(d.charge); });
+  $('updated').textContent = d.updated ? 'Last checked against RackEmApp: ' + d.updated : '';
+  let saved = '';
+  try { saved = localStorage.getItem('bdpl-team') || ''; } catch (e) { /* storage is off */ }
+  if (d.teams.some(t => t.name === saved)) { $('team').value = saved; show(saved); }
+  if (!d.teams.length) say('No teams to show yet. The season has not started.');
+}
+
+$('team').addEventListener('change', e => {
+  try { localStorage.setItem('bdpl-team', e.target.value); } catch (err) { /* storage is off */ }
+  show(e.target.value);
+});
+
+if (!DATA_URL) {
+  $('demo').hidden = false;
+  start(DEMO);
+} else {
+  fetch(DATA_URL)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(start)
+    .catch(() => {
+      $('team').replaceChildren(new Option('Not available', ''));
+      say('The registration details could not be loaded. Please try again in a few minutes.');
+    });
+}
+</script>
+</body>
+</html>
