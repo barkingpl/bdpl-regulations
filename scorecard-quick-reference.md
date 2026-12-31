@@ -157,7 +157,7 @@ If you do not accept the result, register a dispute in RackEmApp instead of conf
 
 | Action | Deadline |
 |--------|----------|
-| New player registration | Midnight (23:59) Tuesday |
+| New player registration | 24 hours before the fixture starts (20:30 Tuesday for a Wednesday fixture) |
 | Players at venue | 20:15 |
 | Both full line-ups locked in on RackEmApp | 20:25 |
 | Match starts | 20:30 |

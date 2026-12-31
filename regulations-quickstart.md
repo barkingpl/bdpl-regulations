@@ -71,7 +71,7 @@ Paper scorecards are no longer accepted.
 
 ## PLAYER REGISTRATION
 
-- All players must be registered **before** they play
+- All players must be registered at least **24 hours before** the fixture starts (20:30 Tuesday for a Wednesday fixture)
 - Unregistered player = £10 fine + frames awarded to opponents
 - Players can only be registered with ONE team
 
