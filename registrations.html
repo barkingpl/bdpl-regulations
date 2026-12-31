@@ -22,6 +22,8 @@ select{width:100%;font:inherit;padding:11px;border:1px solid #8a948d;border-radi
 .box.due{background:#fff3d6;border-color:#e2b84c}
 .next{margin:0 0 16px;font-weight:bold}
 section{background:#fff;border:1px solid #d9ddd9;border-radius:6px;padding:14px;margin-bottom:16px}
+section p{margin:0 0 8px}
+section p:last-child{margin-bottom:0}
 h2{font-size:18px;margin:0 0 8px}
 ul{margin:0;padding:0;list-style:none}
 li.reg{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #e6e9e6}
@@ -51,6 +53,11 @@ a{color:#1f5f3a}
       <div class="box"><b id="left"></b><span>free ones left</span></div>
       <div class="box" id="owedBox"><b id="owed"></b><span>to pay</span></div>
     </div>
+    <section id="pay" hidden>
+      <h2>How to pay</h2>
+      <p>Send <b id="payAmount"></b> to the league's usual account, using the reference <b id="payRef"></b>.</p>
+      <p>The bank details are pinned in your Divisional WhatsApp group. The league will never announce new bank details on this page.</p>
+    </section>
     <p class="next" id="next"></p>
     <section>
       <h2>Registered since the season started</h2>
@@ -101,6 +108,16 @@ function el(tag, cls, text) {
   return e;
 }
 
+// Bank references can be 18 characters at most, so long names are shortened:
+// "Keith Davis Wanderers" becomes "REG K D WANDERERS".
+function payRef(name) {
+  const words = name.toUpperCase().replace(/['\u2019]S\b/g, '').replace(/&/g, ' ').replace(/[^A-Z0-9 ]/g, '')
+    .split(/\s+/).filter(w => w && w !== 'AND');
+  const full = words.join(' ');
+  const short = words.map((w, i) => (i < words.length - 1 && w.length > 3 ? w[0] : w)).join(' ');
+  return ('REG ' + (full.length <= 14 ? full : short)).slice(0, 18).trim();
+}
+
 function show(name) {
   const t = data.teams.find(x => x.name === name);
   $('out').hidden = !t;
@@ -109,6 +126,9 @@ function show(name) {
   $('left').textContent = t.freeLeft;
   $('owed').textContent = money(t.owed);
   $('owedBox').classList.toggle('due', t.owed > 0);
+  $('pay').hidden = !(t.owed > 0);
+  $('payAmount').textContent = money(t.owed);
+  $('payRef').textContent = payRef(t.name);
   $('next').textContent = t.freeLeft > 0
     ? 'Your next registration is free.'
     : 'Your next registration will be number ' + (t.total + 1) + ' and will cost ' + money(data.charge) + '.';
