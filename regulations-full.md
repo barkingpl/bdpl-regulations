@@ -1273,8 +1273,6 @@ The requirement to have played in a minimum number of league or cup matches (as 
 
 ## 5.10 Ladies KO Cup
 
-**This competition will not run in 2027.** The rules below are kept for future seasons.
-
 **Eligibility**
 - Open to all registered female League players meeting general competition eligibility
 
@@ -1294,8 +1292,6 @@ The requirement to have played in a minimum number of league or cup matches (as 
 **Note:** Competition format subject to change at Committee discretion based on entries and time constraints.
 
 ## 5.11 Young Player KO Cup
-
-**This competition will not run in 2027.** The rules below are kept for future seasons.
 
 **Eligibility**
 - Open to all registered League players meeting general competition eligibility
@@ -1796,8 +1792,8 @@ Grievances may concern:
 | Pat Little Delegates Cup | N/A | Race to 4 (best of 7) | Must have attended 2 of 3 delegates meetings; one per team |
 | Tom McTaggert Trophy | N/A | Race to 4 (best of 7) | One per team; cannot also enter Pat Little |
 | Seniors Cup | 8 | Race to 4 (best of 7) | 50+ years old on competition date |
-| Ladies Cup | - | - | Not running in 2027 |
-| Young Player Cup | - | - | Not running in 2027 |
+| Ladies Cup | 8 | Race to 4 (best of 7) | Female players only |
+| Young Player Cup | 8 | Race to 4 (best of 7) | Under 21 on competition date |
 
 All competitions require: registered player, minimum match attendance met (Section 5.1; registered captains exempt), entry fee paid, no suspensions, fines under £30.
 

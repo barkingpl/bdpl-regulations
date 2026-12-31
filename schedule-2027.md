@@ -60,8 +60,9 @@
 
 ### League Format
 
-- **Premier Division:** 9 teams. Each team plays 24 matches and has 3 free weeks
-- **Division 1:** 10 teams. Each team plays 27 matches
+- **Premier Division:** 9 teams
+- **Division 1:** 9 teams
+- Each team plays 24 matches over the 27 weeks and has 3 free weeks, one in each set of fixtures
 - Teams play each other three times: once at home, once away, and a third fixture that is randomly generated as home or away
 - Team fixtures are generated and published in RackEmApp
 
@@ -96,7 +97,6 @@
 - **Minimum match attendance for 2027: 8 matches**
 - League and team knockout matches both count. The Player of the Year table, including cup competitions, is the official record
 - Registered captains are exempt from the minimum
-- There is no Ladies Cup or Young Player Cup in 2027
 - **Pat Little Delegates Cup:** players must have personally attended 2 of the 3 delegates meetings. No substitutions or exceptions
 
 ---

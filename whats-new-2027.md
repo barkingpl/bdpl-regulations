@@ -28,7 +28,6 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 - **New Plate Competition:** lose your first match in the Darren Henshaw or your Divisional Cup and you're in the Plate, even if you're still in the other cup.
 - **Minimum attendance is now 8 matches** (was 4). League and team cup matches both count, using the Player of the Year table. Registered captains are still exempt.
 - **Pat Little Delegates Cup:** you must personally attend 2 of the 3 delegates meetings. No substitutions or exceptions.
-- **Not running in 2027:** the Ladies Cup and the Young Player Cup.
 
 ## Dates to Remember
 
