@@ -250,8 +250,9 @@ Where a match is cancelled by the opposing team before the attending team has tr
 - New players (not registered with any team the previous season) must be added via the New Player Registration form on the website
 
 **Deadline:**
-- All registrations must be completed before the registration window closes
-- Players not registered by this deadline cannot play until registered via the mid-season process
+- Teams must be registered before the registration window closes
+- Captains can still add players after the window closes. To play in the first fixture, a player must be registered by **midnight (23:59) on the day before it**
+- Players registered after that are not eligible until the following week's fixture
 
 ### New Player Registration (Mid-Season)
 
@@ -287,7 +288,8 @@ Where a match is cancelled by the opposing team before the attending team has tr
 4. New team's captain registers the player via the website
 
 **Timing:**
-- Transfer requests must be submitted at least **10 days before the first fixture** to allow processing before the registration window closes
+- Transfer requests must be submitted by **midnight (23:59) on the day before the first fixture**
+- The player cannot play for the new team until the Committee has processed the transfer and the new team has registered them, so requests should be made as early as possible
 - Mid-season transfers are **not permitted** except in exceptional circumstances at Committee discretion
 
 **Vexatious Transfer Requests:**
@@ -1743,8 +1745,9 @@ Grievances may concern:
 
 | **Action** | **Deadline** |
 |------------|--------------|
-| Transfer request (pre-season) | 10 days before first fixture |
-| Start of season registration window closes | Date in Season Schedule |
+| Team registration window closes | Date in Season Schedule |
+| Player registration for the first fixture | Midnight (23:59) the day before |
+| Transfer request (pre-season) | Midnight (23:59) the day before the first fixture |
 | Team registration fee paid | Date in Season Schedule |
 | New player registration (mid-season) | Midnight (23:59) Tuesday |
 | Players present at venue | 20:15 |
