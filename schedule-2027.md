@@ -46,8 +46,8 @@
 | 15/09/2027 | Jeff Fuller Singles - Quarter and Semi Finals |  |
 | 22/09/2027 | Week 24 |  |
 | 29/09/2027 | Henry Thorpe Pairs - Quarter and Semi Finals |  |
-| 06/10/2027 | Week 25 |  |
-| 13/10/2027 | Over 50's Cup - Night 1 | Down to the last 16. Minimum match attendance required (see below) |
+| 06/10/2027 | Over 50's Cup - Night 1 | Down to the last 16. Minimum match attendance required (see below) |
+| 13/10/2027 | Week 25 |  |
 | 20/10/2027 | Week 26 |  |
 | 27/10/2027 | Week 27 |  |
 | 03/11/2027 | Over 50's Cup - Night 2 | Last 16 down to the two finalists |
