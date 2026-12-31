@@ -34,8 +34,8 @@ The main rule changes for the 2027 season. This is a summary, so the [Full Regul
 | Date | What |
 |------|------|
 | Wed 13 January | Pre-season registration closes |
-| Wed 20 January | League fees due (£140 per team) |
-| Tue 26 January | First delegates meeting and cup prelim draws |
+| Sun 17 January | League fees due by midnight (£140 per team) |
+| Tue 19 January | First delegates meeting and cup prelim draws |
 | Wed 3 February | Week 1 |
 | Wed 1 September | Last day for new players and rescheduled matches |
 | Sat 20 November | Finals and Presentation Night |
