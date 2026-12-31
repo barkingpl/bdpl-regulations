@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Cup Prelim Draw — BDPL</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#eef0f4;color:#111;font-size:15px;line-height:1.45}
+.app{max-width:940px;margin:0 auto;padding:20px 16px}
+.hdr{margin-bottom:20px}
+.lg{font-size:12px;font-weight:700;letter-spacing:2px;color:#0d2b45;text-transform:uppercase}
+h1{font-size:24px;color:#0d2b45}
+.hdr p{color:#555}
+a{color:#1f5f94}
+.card{background:#fff;border-radius:8px;border:1px solid #ddd;margin-bottom:18px;overflow:hidden}
+.card>h2{background:#0d2b45;color:#fff;padding:12px 18px;font-size:15px}
+.cb{padding:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+label{display:block;font-weight:700;margin-bottom:4px}
+label span{font-weight:400;color:#555}
+textarea{width:100%;height:230px;padding:10px;border:1px solid #aaa;border-radius:5px;font:inherit}
+textarea:disabled{background:#f3f4f6;color:#444}
+.plan{margin:14px 0;padding:10px 14px;background:#f0f4f8;border-radius:6px}
+.err{margin:14px 0;padding:10px 14px;background:#fdf0f0;border:1px solid #e5b3b3;border-radius:6px;color:#a32c1f}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+button{padding:11px 20px;border:0;border-radius:6px;font:inherit;font-weight:700;cursor:pointer;color:#fff;background:#0d2b45}
+button.go{background:#1e7e45}
+button.quiet{background:#fff;color:#0d2b45;border:1px solid #0d2b45}
+button.stop{background:#fff;color:#a32c1f;border:1px solid #a32c1f}
+button:disabled{opacity:.4;cursor:default}
+.now{text-align:center;padding:22px 10px;margin-bottom:16px;background:#f0f4f8;border-radius:6px;min-height:138px}
+.now .c{color:#444}
+.now .t{font-size:32px;font-weight:700;color:#0d2b45;line-height:1.2;margin:4px 0}
+.cup{border-top:1px solid #ddd;padding:14px 0}
+.cup:first-child{border-top:0;padding-top:0}
+.cup h3{font-size:17px;color:#0d2b45;margin-bottom:6px}
+.m{display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;border:1px solid #d8d8d8;border-radius:5px;margin-bottom:6px}
+.m div{padding:9px 12px;font-weight:700;overflow-wrap:anywhere}
+.m div:first-child{text-align:right}
+.m .v{padding:0;text-align:center;font-weight:400;color:#555}
+.m .wait{font-weight:400;color:#777}
+.bye{color:#444;font-size:14px;margin-top:6px}
+.stamp{color:#444;margin:12px 0}
+ul{padding-left:20px}
+[hidden]{display:none!important}
+@media print{
+  body{background:#fff}.noprint{display:none!important}.app{padding:0}.card{border:0}
+  .card>h2{background:none;color:#0d2b45;padding:0 0 8px;font-size:18px}.cb{padding:0}
+  .cup{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="hdr">
+    <div class="lg">Barking &amp; District Pool League</div>
+    <h1>Team Cup Prelim Draw</h1>
+    <p class="noprint">Draws the prelims for all three team cups together. <a href="./">Singles and pairs draws are here</a>.</p>
+  </div>
+
+  <section class="card noprint">
+    <h2>1. Teams</h2>
+    <div class="cb">
+      <div class="two">
+        <div><label for="prem">Premier Division <span>(one team per line)</span></label><textarea id="prem"></textarea></div>
+        <div><label for="div1">Division 1 <span>(one team per line)</span></label><textarea id="div1"></textarea></div>
+      </div>
+      <div class="plan" id="plan" role="status"></div>
+      <div class="err" id="err" role="alert" hidden></div>
+      <button class="go" id="start">Start the draw</button>
+    </div>
+  </section>
+
+  <section class="card" id="drawCard" hidden>
+    <h2>2. The draw</h2>
+    <div class="cb">
+      <div class="now noprint" id="now" role="status"></div>
+      <div class="btns noprint" style="margin-bottom:18px">
+        <button class="go" id="next">Draw next team</button>
+        <button class="quiet" id="rest">Draw the rest</button>
+        <button class="quiet" id="copy" hidden>Copy for WhatsApp</button>
+        <button class="quiet" id="print" hidden>Print</button>
+        <button class="stop" id="again">Start again</button>
+      </div>
+      <div id="cups"></div>
+      <p class="stamp" id="stamp"></p>
+    </div>
+  </section>
+
+  <section class="card noprint">
+    <h2>How it works</h2>
+    <div class="cb"><ul>
+      <li>The Division 1 Cup prelims are drawn first, then the Premier Division Cup, then the Darren Henshaw. The order doesn't change any team's chances.</li>
+      <li>As soon as a team is drawn for a prelim, it comes out of the prelim draw for the other cups.</li>
+      <li>The first team drawn in each match is at home.</li>
+      <li>The number of prelims is worked out from the number of teams. Everyone else goes straight through.</li>
+      <li>The teams and the draw are saved in this browser, so refreshing the page won't lose them.</li>
+    </ul></div>
+  </section>
+</div>
+<script>
+/* ---- The draw itself ---- */
+const CUPS = [
+  { id: 'div1', name: 'Division 1 Cup' },
+  { id: 'prem', name: 'Premier Division Cup' },
+  { id: 'shield', name: 'Darren Henshaw KO Shield' }
+];
+
+// Prelims needed to bring this many teams down to 16, 8, 4 and so on.
+function prelimMatches(n) {
+  let p = 1;
+  while (p * 2 <= n) p *= 2;
+  return n ? n - p : 0;
+}
+function roundSize(n) { return n - prelimMatches(n); }
+
+function newDraw(prem, div1) {
+  const entrants = { shield: [...prem, ...div1], prem: [...prem], div1: [...div1] };
+  const need = {};
+  CUPS.forEach(c => { need[c.id] = prelimMatches(entrants[c.id].length) * 2; });
+  return { entrants, need, drawn: { shield: [], prem: [], div1: [] }, at: '' };
+}
+
+// The cup being drawn now, or undefined when the draw is finished.
+function currentCup(d) { return CUPS.find(c => d.drawn[c.id].length < d.need[c.id]); }
+
+// Teams that can come out next. A team already in any prelim is left out.
+function pool(d, cupId) {
+  const used = new Set(CUPS.flatMap(c => d.drawn[c.id]));
+  return d.entrants[cupId].filter(t => !used.has(t));
+}
+
+// An evenly random whole number from 0 to n - 1.
+function randomBelow(n) {
+  const limit = Math.floor(4294967296 / n) * n, box = new Uint32Array(1);
+  do crypto.getRandomValues(box); while (box[0] >= limit);
+  return box[0] % n;
+}
+
+function drawNext(d) {
+  const cup = currentCup(d);
+  if (!cup) return null;
+  const from = pool(d, cup.id);
+  const team = from[randomBelow(from.length)];
+  d.drawn[cup.id].push(team);
+  return { cup, team, home: d.drawn[cup.id].length % 2 === 1 };
+}
+
+function problem(prem, div1) {
+  if (prem.length < 2 || div1.length < 2) return 'Enter at least two teams in each division.';
+  const seen = new Set();
+  for (const t of [...prem, ...div1]) {
+    const k = t.toLowerCase();
+    if (seen.has(k)) return '"' + t + '" is entered twice.';
+    seen.add(k);
+  }
+  const n = newDraw(prem, div1).need;
+  if (n.shield + n.prem + n.div1 > prem.length + div1.length) {
+    return 'With this many teams, there are too many prelims for every team to play only one.';
+  }
+  return '';
+}
+
+/* ---- The page ---- */
+const $ = id => document.getElementById(id);
+const KEY = 'bdpl-prelims';
+let draw = null, last = null;
+
+const lines = id => $(id).value.split('\n').map(s => s.trim().replace(/\s+/g, ' ')).filter(Boolean);
+const plural = n => n + (n === 1 ? ' prelim' : ' prelims');
+const roundName = n => (n === 8 ? 'the quarter finals' : n === 4 ? 'the semi finals' : n === 2 ? 'the final' : 'the last ' + n);
+
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify({ prem: $('prem').value, div1: $('div1').value, draw })); } catch (e) { /* storage is off */ }
+}
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text) e.textContent = text;
+  return e;
+}
+
+function showPlan() {
+  const n = newDraw(lines('prem'), lines('div1')).need;
+  $('plan').textContent = lines('prem').length + ' Premier teams and ' + lines('div1').length + ' Division 1 teams. ' +
+    CUPS.map(c => c.name + ': ' + plural(n[c.id] / 2)).join('. ') + '.';
+}
+
+function byes(cupId) { return draw.entrants[cupId].filter(t => !draw.drawn[cupId].includes(t)).sort((a, b) => a.localeCompare(b)); }
+
+function render() {
+  const on = !!draw, cup = on ? currentCup(draw) : null, done = on && !cup;
+  $('prem').disabled = $('div1').disabled = on;
+  $('start').hidden = on;
+  $('drawCard').hidden = !on;
+  showPlan();
+  if (!on) return;
+  $('next').hidden = $('rest').hidden = done;
+  $('copy').hidden = $('print').hidden = !done;
+
+  const now = $('now');
+  now.replaceChildren();
+  if (last) {
+    now.append(el('div', 'c', last.cup.name + (last.home ? ', home team' : ', away team')), el('div', 't', last.team));
+  }
+  now.append(el('div', 'c', done ? 'The draw is complete' :
+    'Next: ' + cup.name + ', ' + (draw.drawn[cup.id].length % 2 ? 'away' : 'home') + ' team, from ' + pool(draw, cup.id).length + ' teams'));
+
+  $('cups').replaceChildren(...CUPS.map(c => {
+    const box = el('div', 'cup'), got = draw.drawn[c.id];
+    box.append(el('h3', '', c.name));
+    if (!draw.need[c.id]) box.append(el('p', '', 'No prelims needed.'));
+    for (let i = 0; i < draw.need[c.id]; i += 2) {
+      const m = el('div', 'm');
+      m.append(el('div', got[i] ? '' : 'wait', got[i] || 'Home'), el('div', 'v', 'v'), el('div', got[i + 1] ? '' : 'wait', got[i + 1] || 'Away'));
+      box.append(m);
+    }
+    if (done) box.append(el('p', 'bye', 'Straight through to ' + roundName(roundSize(draw.entrants[c.id].length)) + ': ' + byes(c.id).join(', ')));
+    return box;
+  }));
+  $('stamp').textContent = done ? 'Drawn ' + draw.at : '';
+}
+
+function step() {
+  last = drawNext(draw);
+  if (!currentCup(draw)) draw.at = new Date().toLocaleString('en-GB', { dateStyle: 'full', timeStyle: 'short' });
+  save();
+}
+
+function message() {
+  return ['*BDPL Team Cup Prelim Draw*', ...CUPS.map(c => {
+    const g = draw.drawn[c.id], out = ['', '*' + c.name + '*'];
+    if (!g.length) out.push('No prelims needed');
+    for (let i = 0; i < g.length; i += 2) out.push(g[i] + ' v ' + g[i + 1]);
+    return out.join('\n');
+  }), '', 'First team drawn is at home. All other teams go straight through.', 'Drawn ' + draw.at].join('\n');
+}
+
+['prem', 'div1'].forEach(id => $(id).addEventListener('input', () => { $('err').hidden = true; showPlan(); save(); }));
+$('start').addEventListener('click', () => {
+  const bad = problem(lines('prem'), lines('div1'));
+  $('err').textContent = bad;
+  $('err').hidden = !bad;
+  if (bad) return;
+  draw = newDraw(lines('prem'), lines('div1'));
+  last = null;
+  if (!currentCup(draw)) draw.at = new Date().toLocaleString('en-GB', { dateStyle: 'full', timeStyle: 'short' });
+  save(); render();
+  $('drawCard').scrollIntoView();
+});
+$('next').addEventListener('click', () => { step(); render(); });
+$('rest').addEventListener('click', () => { while (currentCup(draw)) step(); render(); });
+$('print').addEventListener('click', () => window.print());
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(message()); $('copy').textContent = 'Copied'; }
+  catch (e) { window.prompt('Copy this text:', message()); }
+  setTimeout(() => { $('copy').textContent = 'Copy for WhatsApp'; }, 2000);
+});
+$('again').addEventListener('click', () => {
+  if (!window.confirm('This clears the whole draw. Are you sure?')) return;
+  draw = null; last = null; save(); render();
+});
+
+try {
+  const s = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (s) { $('prem').value = s.prem || ''; $('div1').value = s.div1 || ''; draw = s.draw || null; }
+} catch (e) { /* nothing saved */ }
+render();
+</script>
+</body>
+</html>
